@@ -44,7 +44,7 @@
     </div>
 
     <!-- Home Button -->
-    <a href="./home.html" class="home-btn about-home-btn">
+    <a href="./index.html" class="home-btn about-home-btn">
       <img src="./assets/images/backbtn.png" alt="back" />
     </a>
 
@@ -249,9 +249,7 @@
                 >When we always search for what is lacking</span
               >
               <span class="hindi">जब हम हमेशा कमियाँ ढूंढते रहते हैं</span>
-              <span class="gujrati"
-                >જ્યારે આપણે હંમેશા ખૂટતું શોધ્યા કરીએ</span
-              >
+              <span class="gujrati">જ્યારે આપણે હંમેશા ખૂટતું શોધ્યા કરીએ</span>
             </div>
           </div>
         </div>
@@ -286,42 +284,70 @@
       // Bubble text & positions per slide
       var slideData = [
         {
-          left: { en: "He has more toys than I do", hi: "उसके पास मुझसे ज्यादा खिलौने है", gu: "તેની પાસે મારા કરતાં વધુ રમકડાં છે" },
+          left: {
+            en: "He has more toys than I do",
+            hi: "उसके पास मुझसे ज्यादा खिलौने है",
+            gu: "તેની પાસે મારા કરતાં વધુ રમકડાં છે",
+          },
           showRight: false,
           right: { en: "", hi: "", gu: "" },
           leftPos: { left: "58vw", top: "12vw" },
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
         {
-          left: { en: "I want more toys", hi: "मुझे और खिलौने चाहिए", gu: "મારે વધુ રમકડાં જોઈએ છે" },
+          left: {
+            en: "I want more toys",
+            hi: "मुझे और खिलौने चाहिए",
+            gu: "મારે વધુ રમકડાં જોઈએ છે",
+          },
           showRight: false,
           right: { en: "", hi: "", gu: "" },
           leftPos: { left: "75vw", top: "10vw" },
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
         {
-          left: { en: "I hate my clothes", hi: "मुझे अपने कपड़ों से नफरत है", gu: "મને મારા કપડાંથી નફરત છે" },
+          left: {
+            en: "I hate my clothes",
+            hi: "मुझे अपने कपड़ों से नफरत है",
+            gu: "મને મારા કપડાંથી નફરત છે",
+          },
           showRight: false,
           right: { en: "", hi: "", gu: "" },
           leftPos: { right: "10vw", top: "10vw" },
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
         {
-          left: { en: "Why are you not playing hide and seek with me?", hi: "आप मेरे साथ लुका - छिपी क्यों नहीं खेल रहे", gu: "તમે મારી સાથે સંતાકૂકડી કેમ નથી રમતા?" },
+          left: {
+            en: "Why are you not playing hide and seek with me?",
+            hi: "आप मेरे साथ लुका - छिपी क्यों नहीं खेल रहे",
+            gu: "તમે મારી સાથે સંતાકૂકડી કેમ નથી રમતા?",
+          },
           showRight: true,
-          right: { en: "I want to play with my doll", hi: "मैं अपनी गुड़िया के साथ खेलना चाहती हूँ", gu: "હું મારી ઢીંગલી સાથે રમવા ઇચ્છુ છું" },
+          right: {
+            en: "I want to play with my doll",
+            hi: "मैं अपनी गुड़िया के साथ खेलना चाहती हूँ",
+            gu: "હું મારી ઢીંગલી સાથે રમવા ઇચ્છુ છું",
+          },
           leftPos: { left: "60vw", top: "10vw" },
           rightPos: { left: "62vw", top: "20vw" },
         },
         {
-          left: { en: "Mummy didn't take me to the park", hi: "माँ मुझे पार्क में नहीं ले गईं", gu: "મમ્મી મને બાગમાં ફરવા ન લઈ ગઈ" },
+          left: {
+            en: "Mummy didn't take me to the park",
+            hi: "माँ मुझे पार्क में नहीं ले गईं",
+            gu: "મમ્મી મને બાગમાં ફરવા ન લઈ ગઈ",
+          },
           showRight: false,
           right: { en: "", hi: "", gu: "" },
           leftPos: { left: "66vw", top: "8vw" },
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
         {
-          left: { en: "I don't have any good outfits", hi: "मेरे पास कोई अच्छा गेम नहीं है", gu: "મારી પાસે કોઈ સારી ગેમ નથી" },
+          left: {
+            en: "I don't have any good outfits",
+            hi: "मेरे पास कोई अच्छा गेम नहीं है",
+            gu: "મારી પાસે કોઈ સારી ગેમ નથી",
+          },
           showRight: false,
           right: { en: "", hi: "", gu: "" },
           leftPos: { left: "65vw", top: "16.3vw" },
@@ -396,28 +422,37 @@
       }
 
       function updateDialogue(data) {
-        var langMap = { "English": "en", "Hindi": "hi", "Gujrati": "gu" };
+        var langMap = { English: "en", Hindi: "hi", Gujrati: "gu" };
         var langKey = langMap[sessionStorage.getItem("lang")] || "en";
         var leftEl = document.getElementById("whyDialogueLeft");
         var rightEl = document.getElementById("whyDialogueRight");
 
         leftEl.style.display = "flex";
-        document.getElementById("whyLeftText").textContent = typeof data.left === "object" ? (data.left[langKey] || data.left.en) : data.left;
+        document.getElementById("whyLeftText").textContent =
+          typeof data.left === "object"
+            ? data.left[langKey] || data.left.en
+            : data.left;
         leftEl.style.left = data.leftPos.left;
         leftEl.style.top = data.leftPos.top;
 
         rightEl.style.display = data.showRight ? "flex" : "none";
         if (data.showRight) {
-          document.getElementById("whyRightText").textContent = typeof data.right === "object" ? (data.right[langKey] || data.right.en) : data.right;
+          document.getElementById("whyRightText").textContent =
+            typeof data.right === "object"
+              ? data.right[langKey] || data.right.en
+              : data.right;
           rightEl.style.left = data.rightPos.left;
           rightEl.style.top = data.rightPos.top;
         }
       }
 
       var _origVal = val;
-      val = function(selectedLang) {
+      val = function (selectedLang) {
         _origVal(selectedLang);
-        if (typeof updateDialogue === "function" && typeof swiper !== "undefined") {
+        if (
+          typeof updateDialogue === "function" &&
+          typeof swiper !== "undefined"
+        ) {
           updateDialogue(slideData[swiper.activeIndex]);
         }
       };

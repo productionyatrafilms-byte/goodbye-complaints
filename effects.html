@@ -44,7 +44,7 @@
     </div>
 
     <!-- Home Button -->
-    <a href="./home.html" class="home-btn about-home-btn">
+    <a href="./index.html" class="home-btn about-home-btn">
       <img src="./assets/images/backbtn.png" alt="back" />
     </a>
 
@@ -182,7 +182,7 @@
         <div class="about-smoke-label">
           <span class="english">Effects of Complaining</span>
           <span class="hindi">शिकायत के नुकसान</span>
-          <span class="gujrati">ફરિયાદના<br>નુકશાન</span>
+          <span class="gujrati">ફરિયાદના<br />નુકશાન</span>
         </div>
       </div>
 
@@ -271,7 +271,11 @@
       // bubble: false = no bubble on that slide
       var slideData = [
         {
-          left: { en: "I want to buy new shoes", hi: "मैं नए जूते खरीदना चाहता हूँ", gu: "હું નવા પગરખાં ખરીદવા ઈચ્છું છું." },
+          left: {
+            en: "I want to buy new shoes",
+            hi: "मैं नए जूते खरीदना चाहता हूँ",
+            gu: "હું નવા પગરખાં ખરીદવા ઈચ્છું છું.",
+          },
           showRight: false,
           right: { en: "", hi: "", gu: "" },
           mirrorBubble: true,
@@ -279,7 +283,11 @@
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
         {
-          left: { en: "I want new colour pencils. these r not good", hi: "मुझे नयी कलर पेंसिल चाहिए। ये अच्छे नहीं हैं", gu: "આ પેન્સિલ સારી નથી. મને નવી કલર પેન્સિલ જોઈએ છે" },
+          left: {
+            en: "I want new colour pencils. these r not good",
+            hi: "मुझे नयी कलर पेंसिल चाहिए। ये अच्छे नहीं हैं",
+            gu: "આ પેન્સિલ સારી નથી. મને નવી કલર પેન્સિલ જોઈએ છે",
+          },
           showRight: false,
           right: { en: "", hi: "", gu: "" },
           mirrorBubble: true,
@@ -287,9 +295,17 @@
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
         {
-          left: { en: "Why are you not talking to me?", hi: "क्यों तुम मुझसे बात नहीं कर रही हो?", gu: "તું કેમ મારી સાથે વાત નથી કરતી?" },
+          left: {
+            en: "Why are you not talking to me?",
+            hi: "क्यों तुम मुझसे बात नहीं कर रही हो?",
+            gu: "તું કેમ મારી સાથે વાત નથી કરતી?",
+          },
           showRight: true,
-          right: { en: "Because you are always complaining", hi: "क्योंकि तुम हमेशा शिकायत करते हो", gu: "કારણકે તું હંમેશા ફરિયાદ જ કરે છે" },
+          right: {
+            en: "Because you are always complaining",
+            hi: "क्योंकि तुम हमेशा शिकायत करते हो",
+            gu: "કારણકે તું હંમેશા ફરિયાદ જ કરે છે",
+          },
           leftPos: { left: "50vw", top: "13vw" },
           rightPos: { left: "80vw", top: "11.67vw" },
         },
@@ -360,7 +376,7 @@
       }
 
       function updateDialogue(data) {
-        var langMap = { "English": "en", "Hindi": "hi", "Gujrati": "gu" };
+        var langMap = { English: "en", Hindi: "hi", Gujrati: "gu" };
         var langKey = langMap[sessionStorage.getItem("lang")] || "en";
         var leftEl = document.getElementById("effDialogueLeft");
         var rightEl = document.getElementById("effDialogueRight");
@@ -370,13 +386,22 @@
           rightEl.style.display = "none";
         } else {
           leftEl.style.display = "flex";
-          document.getElementById("effLeftText").textContent = typeof data.left === "object" ? (data.left[langKey] || data.left.en) : data.left;
+          document.getElementById("effLeftText").textContent =
+            typeof data.left === "object"
+              ? data.left[langKey] || data.left.en
+              : data.left;
           leftEl.style.left = data.leftPos.left;
           leftEl.style.top = data.leftPos.top;
-          leftEl.classList.toggle("bubble-mirrored", data.mirrorBubble === true);
+          leftEl.classList.toggle(
+            "bubble-mirrored",
+            data.mirrorBubble === true,
+          );
           rightEl.style.display = data.showRight ? "flex" : "none";
           if (data.showRight) {
-            document.getElementById("effRightText").textContent = typeof data.right === "object" ? (data.right[langKey] || data.right.en) : data.right;
+            document.getElementById("effRightText").textContent =
+              typeof data.right === "object"
+                ? data.right[langKey] || data.right.en
+                : data.right;
             rightEl.style.left = data.rightPos.left;
             rightEl.style.top = data.rightPos.top;
           }
@@ -384,9 +409,12 @@
       }
 
       var _origVal = val;
-      val = function(selectedLang) {
+      val = function (selectedLang) {
         _origVal(selectedLang);
-        if (typeof updateDialogue === "function" && typeof swiper !== "undefined") {
+        if (
+          typeof updateDialogue === "function" &&
+          typeof swiper !== "undefined"
+        ) {
           updateDialogue(slideData[swiper.activeIndex]);
         }
       };
