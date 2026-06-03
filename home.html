@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Say Goodbye to Complaints</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/home.css" />
+  </head>
+
+  <body id="body">
+    <!-- Language Selector -->
+    <div id="langSelect">
+      <div id="language">
+        <label
+          ><input
+            type="radio"
+            onclick="val('English')"
+            name="lang"
+            id="en"
+            value="English"
+          /><span>E</span></label
+        >
+        <label
+          ><input
+            type="radio"
+            onclick="val('Hindi')"
+            name="lang"
+            id="hi"
+            value="Hindi"
+          /><span>H</span></label
+        >
+        <label
+          ><input
+            type="radio"
+            onclick="val('Gujrati')"
+            name="lang"
+            id="gu"
+            value="Gujrati"
+          /><span>G</span></label
+        >
+      </div>
+    </div>
+
+    <!-- Home Button -->
+    <a href="./home.html" class="home-btn left-corners">
+      <img src="./assets/images/backbtn.png" alt="back" />
+    </a>
+
+    <!-- Main Container -->
+    <div class="main-container">
+      <!-- Landing page background video -->
+      <video class="landing-bg" autoplay muted loop playsinline>
+        <source src="./assets/images/boyandgirl.mp4" type="video/mp4" />
+      </video>
+
+      <!-- Clouds (initial frame only, hidden on Enter) -->
+      <img
+        src="./assets/images/clouds.png"
+        alt=""
+        class="clouds-layer"
+        id="cloudsLayer"
+      />
+
+      <!-- ── FRAME 1: Word blocks (initial state) ── -->
+      <div class="goodbye-block" id="goodbyeBlock">
+        <p class="goodbye-text">
+          <span class="english">Goodbye</span>
+          <span class="hindi">अलविदा</span>
+          <span class="gujrati">અલવિદા</span>
+        </p>
+      </div>
+
+      <p class="say-word" id="sayWord">
+        <span class="english">Say</span>
+        <span class="hindi">कहो</span>
+        <span class="gujrati">કહો</span>
+      </p>
+
+      <p class="to-word" id="toWord">
+        <span class="english">To</span>
+        <span class="hindi">को</span>
+        <span class="gujrati">ને</span>
+      </p>
+
+      <div class="complaints-block" id="complaintsBlock">
+        <p class="complaints-text">
+          <span class="english">Complaints</span>
+          <span class="hindi">शिकायतें</span>
+          <span class="gujrati">ફરિયાદો</span>
+        </p>
+      </div>
+
+      <!-- ── FRAME 2: Title bar (shown on Enter) ── -->
+      <div class="title-bar" id="titleBar">
+        <img
+          src="./assets/images/titlebanner.png"
+          alt=""
+          class="title-banner-bg"
+        />
+        <p class="title-text">
+          <span class="english">Say Goodbye to Complaints</span>
+          <span class="hindi">शिकायतों को अलविदा कहें</span>
+          <span class="gujrati">ફરિયાદોને અલવિદા કહો</span>
+        </p>
+      </div>
+
+      <!-- Enter Button (hidden after click) -->
+      <button class="enter-btn" id="enterBtn">
+        <span class="english">Enter</span>
+        <span class="hindi">प्रवेश करें</span>
+        <span class="gujrati">પ્રવેશ કરો</span>
+      </button>
+
+      <!-- ── Transition overlay (shown after bus leaves, before nav) ── -->
+      <div class="transition-overlay" id="transitionOverlay">
+        <img src="./assets/images/leftover.png" alt="" class="trans-leftover" />
+        <img src="./assets/images/smok.png" alt="" class="trans-smok" />
+        <div class="trans-textsmoke-wrap">
+          <img
+            src="./assets/images/textsmoke.png"
+            alt=""
+            class="trans-textsmoke"
+          />
+          <p class="trans-label" id="transLabel"></p>
+        </div>
+      </div>
+
+      <!-- ── Front layer (slides up from bottom on Enter) ── -->
+      <div class="front-layer" id="frontLayer">
+        <img
+          src="./assets/images/frontlayer.png"
+          alt=""
+          class="frontlayer-img"
+        />
+      </div>
+
+      <!-- ── Bus scene (drives in from right on Enter) ── -->
+      <div class="bus-scene" id="busScene" style="transform: translateX(110vw)">
+        <!-- Smoke (behind bus) -->
+        <div class="smok smok-left">
+          <img src="./assets/images/smok-1.svg" alt="" />
+        </div>
+        <div class="smok smok-mid">
+          <img src="./assets/images/smok-2.svg" alt="" />
+        </div>
+        <div class="smok smok-mid2">
+          <img src="./assets/images/smok-3.svg" alt="" />
+        </div>
+
+        <!-- Shadow under bus -->
+        <!-- <div class="bus-shadow">
+          <img src="./assets/images/ellipse-shadow.svg" alt="" />
+        </div> -->
+
+        <!-- Bus body with windows overlaid inside (% of bus image) -->
+        <div class="bus-body">
+          <img src="./assets/images/bus.png" alt="bus" />
+          <!-- Spinning tyres overlaid on bus.png wheels -->
+          <img
+            src="./assets/images/backtyre.png"
+            alt=""
+            class="tyre-overlay tyre-overlay-back"
+          />
+          <img
+            src="./assets/images/tyre 2.png"
+            alt=""
+            class="tyre-overlay tyre-overlay-front"
+          />
+          <div class="bus-windows">
+            <div class="bus-window" data-href="./what.html">
+              <div class="win-glass-wrap"><div class="win-glass"></div></div>
+              <div class="win-bar">
+                <p class="win-label">
+                  <span class="english">What is complain?</span
+                  ><span class="hindi">शिकायत क्या है?</span
+                  ><span class="gujrati">ફરિયાદ શું છે?</span>
+                </p>
+              </div>
+              <div class="win-border"></div>
+            </div>
+            <div class="bus-window" data-href="./about.html?slide=1">
+              <div class="win-glass-wrap"><div class="win-glass"></div></div>
+              <div class="win-bar">
+                <p class="win-label">
+                  <span class="english">What do we complain about?</span
+                  ><span class="hindi">हम किस बारे में शिकायत करते हैं?</span
+                  ><span class="gujrati">આપણે શેની ફરિયાદ કરીએ?</span>
+                </p>
+              </div>
+              <div class="win-border"></div>
+            </div>
+            <div class="bus-window" data-href="./why.html">
+              <div class="win-glass-wrap"><div class="win-glass"></div></div>
+              <div class="win-bar">
+                <p class="win-label">
+                  <span class="english">Why do we Complain?</span
+                  ><span class="hindi">हम शिकायत क्यों करते हैं?</span
+                  ><span class="gujrati">આપણે ફરિયાદ શા માટે કરીએ?</span>
+                </p>
+              </div>
+              <div class="win-border"></div>
+            </div>
+            <div class="bus-window" data-href="./effects.html">
+              <div class="win-glass-wrap"><div class="win-glass"></div></div>
+              <div class="win-bar">
+                <p class="win-label">
+                  <span class="english">Effects of Complaining</span
+                  ><span class="hindi">शिकायत के नुकसान</span
+                  ><span class="gujrati">ફરિયાદના નુકશાન</span>
+                </p>
+              </div>
+              <div class="win-border"></div>
+            </div>
+            <div class="bus-window" data-href="./instead.html">
+              <div class="win-glass-wrap"><div class="win-glass"></div></div>
+              <div class="win-bar">
+                <p class="win-label">
+                  <span class="english"
+                    >What should we do instead of complaining?</span
+                  ><span class="hindi">शिकायत की जगह क्या करें?</span
+                  ><span class="gujrati">ફરિયાદ ને બદલે શું કરવું?</span>
+                </p>
+              </div>
+              <div class="win-border"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Exhaust smoke -->
+        <div class="exhaust-smoke exhaust-1">
+          <img src="./assets/images/smoke-2.png" alt="" />
+        </div>
+        <div class="exhaust-smoke exhaust-2">
+          <img src="./assets/images/smoke.png" alt="" />
+        </div>
+        <div class="exhaust-block"></div>
+      </div>
+      <!-- /bus-scene -->
+    </div>
+    <!-- /main-container -->
+
+    <script src="./js/jquery-3.7.1.js"></script>
+    <script src="./js/custom.js"></script>
+    <script>
+      const enterBtn = document.getElementById("enterBtn");
+      const frontLayer = document.getElementById("frontLayer");
+      const busScene = document.getElementById("busScene");
+      const homeBtn = document.querySelector(".home-btn");
+      const cloudsLayer = document.getElementById("cloudsLayer");
+      const titleBar = document.getElementById("titleBar");
+      const wordBlocks = [
+        "goodbyeBlock",
+        "sayWord",
+        "toWord",
+        "complaintsBlock",
+      ].map((id) => document.getElementById(id));
+
+      enterBtn.addEventListener("click", function () {
+        homeBtn.classList.add("visible");
+        cloudsLayer.style.opacity = "0";
+        // hide word blocks, show title bar
+        wordBlocks.forEach((el) => {
+          el.style.opacity = "0";
+          el.style.pointerEvents = "none";
+        });
+        titleBar.classList.add("visible");
+        // hide Enter button
+        enterBtn.style.opacity = "0";
+        enterBtn.style.pointerEvents = "none";
+
+        // force a reflow so the browser registers the starting transform
+        // before we trigger the transition
+        frontLayer.getBoundingClientRect();
+        busScene.getBoundingClientRect();
+
+        // step 1: frontlayer slides up from bottom
+        requestAnimationFrame(() => {
+          frontLayer.classList.add("slide-down");
+        });
+
+        // step 2: bus drives in from right + spin wheels
+        setTimeout(() => {
+          busScene.style.transition =
+            "transform 1.1s cubic-bezier(0.22, 1, 0.36, 1)";
+          busScene.style.transform = "translateX(0)";
+          busScene.classList.add("spinning");
+          setTimeout(() => busScene.classList.remove("spinning"), 1200);
+        }, 300);
+      });
+
+      // Labels mapped by href — multilingual
+      var windowLabels = {
+        "what.html":         { en: "What is complain?",                        hi: "शिकायत<br>क्या है?",                           gu: "ફરિયાદ<br>શું છે?" },
+        "about.html?slide=1":{ en: "What do we complain about?",               hi: "हम किस बारे में शिकायत करते हैं?",              gu: "આપણે શેની ફરિયાદ કરીએ?" },
+        "why.html":          { en: "Why do we Complain?",                       hi: "हम शिकायत क्यों करते हैं?",                   gu: "આપણે ફરિયાદ કેમ કરીએ?" },
+        "effects.html":      { en: "Effects of Complaining",                    hi: "शिकायत के नुकसान",                            gu: "ફરિયાદના<br>નુકશાન" },
+        "instead.html":      { en: "What should we do instead of complaining?", hi: "शिकायत की जगह क्या करें?",                   gu: "ફરિયાદ ને બદલે શું કરવું?" },
+      };
+
+      document.querySelectorAll(".bus-window").forEach(function (win) {
+        win.addEventListener("click", function () {
+          var href = this.dataset.href;
+
+          // 1. Bus drives off left
+          busScene.style.transition =
+            "transform 0.8s cubic-bezier(0.55, 0, 1, 0.45)";
+          busScene.style.transform = "translateX(-110vw)";
+          busScene.classList.add("spinning");
+
+          // 2. Extract key from href (filename + optional ?slide=N)
+          var hrefKey = href.replace("./", "");
+
+          // 3. Show transition overlay after bus leaves
+          setTimeout(function () {
+            var overlay = document.getElementById("transitionOverlay");
+            var label = document.getElementById("transLabel");
+            var langMap = { "English": "en", "Hindi": "hi", "Gujrati": "gu" };
+            var langKey = langMap[sessionStorage.getItem("lang")] || "en";
+            var entry = windowLabels[hrefKey];
+            label.innerHTML = entry ? (entry[langKey] || entry.en) : "";
+            if (langKey === "hi" || langKey === "gu") {
+              label.style.fontFamily = "system-ui, sans-serif";
+              label.style.fontWeight = "bold";
+            } else {
+              label.style.fontFamily = "";
+              label.style.fontWeight = "";
+            }
+            overlay.classList.add("visible");
+
+            // 4. Navigate after showing overlay for 2s
+            setTimeout(function () {
+              window.location.href = href;
+            }, 2000);
+          }, 850);
+        });
+      });
+    </script>
+  </body>
+</html>

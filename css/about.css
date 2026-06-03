@@ -1,0 +1,516 @@
+/* ── about.css ── */
+
+@font-face {
+  font-family: "Jua";
+  src: url("../assets/fonts/Jua-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Lilita One";
+  src: url("../assets/fonts/LilitaOne-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* Language spans – controlled by custom.js */
+.hindi,
+.gujrati {
+  display: none;
+}
+
+/* Lock scrolling for about page */
+html,
+body {
+  height: 100%;
+  overflow: hidden;
+}
+
+/* ── Canvas ── */
+.about-canvas {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ── Background: frontlayer.png fills the canvas ── */
+.about-bg {
+  position: absolute;
+  inset: 0;
+  background: #ff5784;
+  z-index: 0;
+}
+.about-bg::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("../assets/images/frontlayer.png") center / cover no-repeat;
+  z-index: 1;
+}
+
+/* ── Sky/landing mask (kept for layering depth) ── */
+.about-sky-mask {
+  display: none;
+}
+
+/* ── Home button ── */
+.about-home-btn {
+  position: fixed;
+  left: 3.23vw; /* 62/1920 */
+  top: 3.43vw; /* 37/1080*100vh ~ use vw for consistency */
+  width: 4.17vw; /* 80/1920 */
+  z-index: 9999;
+  display: none;
+  filter: drop-shadow(0 0.21vw 0.1vw rgba(0, 0, 0, 0.25));
+}
+.about-home-btn.visible {
+  display: block;
+}
+.about-home-btn img {
+  width: 100%;
+  display: block;
+}
+
+/* Always show on about page */
+.about-canvas ~ a.about-home-btn,
+a.about-home-btn {
+  display: block;
+}
+
+/* ── Title bar ── */
+.about-title-bar {
+  position: absolute;
+  left: 20.05vw; /* 385/1920 */
+  top: 3.23vw; /* 62/1920 */
+  width: 59.9vw; /* 1150/1920 */
+  height: 5.1vw; /* 98/1920 */
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.about-title-banner {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+.about-title-text {
+  position: relative;
+  z-index: 1;
+  font-family: "Lemon", serif;
+  font-size: clamp(1rem, 3.75vw, 3.75vw);
+  color: #ffe311;
+  text-align: center;
+  white-space: nowrap;
+  text-shadow: 0 0.21vw 0 rgba(0, 0, 0, 0.86);
+  letter-spacing: -0.225vw;
+  line-height: 1;
+}
+
+/* ── Category sidebar ── */
+.about-cats {
+  position: absolute;
+  left: 0;
+  top: 24.27vw;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  z-index: 20;
+}
+
+.about-cat-btn {
+  position: relative;
+  width: 3.49vw;   /* red square */
+  height: 3.49vw;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+/* Red numbered square */
+.about-cat-face {
+  position: absolute;
+  inset: 0;
+  background: #d51717;
+  border: 0.1vw solid black;
+  border-radius: 0.21vw;
+  box-shadow: 0.26vw 0.05vw 0 0 rgba(0, 0, 0, 0.68);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  transition: box-shadow 0.2s;
+}
+.about-cat-num {
+  font-family: "Jua", sans-serif;
+  font-size: 2.5vw;
+  color: white;
+  line-height: 1;
+}
+
+/* Expanding strip — slides out to the right on hover */
+.about-cat-label {
+  position: absolute;
+  left: 3.2vw;          /* flush against the right edge of the square */
+  top: 50%;
+  transform: translateY(-50%);
+  height: 100%;
+  width: 0;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+  transition: width 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  align-items: center;
+}
+
+/* Parallelogram background — skewed rectangle */
+.about-cat-label::before {
+  content: "";
+  position: absolute;
+  left: -0.4vw;
+  top: 0;
+  width: 15vw;
+  height: 100%;
+  background: #fbedc8;
+  border: 0.1vw solid #c8a96e;
+  transform: skewX(-8deg);
+  transform-origin: left center;
+  z-index: 0;
+}
+
+/* Label text */
+.about-cat-label span {
+  position: relative;
+  z-index: 1;
+  font-family: "Jua", sans-serif;
+  font-size: 1.25vw;
+  font-weight: 900;
+  color: #3c3c3c;
+  white-space: nowrap;
+  padding-left: 0.8vw;
+  line-height: 1.2;
+}
+
+/* Expand on hover only */
+.about-cat-btn:hover .about-cat-label {
+  width: 15vw;
+}
+
+.about-cat-btn.active .about-cat-face {
+  box-shadow: 0.26vw 0.05vw 0 0 rgba(0, 0, 0, 0.68), 0 0 0 0.15vw #fff;
+}
+
+/* ── Swiper ── */
+.aboutSwiper {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 5;
+}
+.swiper-slide {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* ── Slide inner ── */
+.about-slide-inner {
+  position: absolute;
+  inset: 0;
+}
+
+/* ── Textsmoke container (png + label inside) ── */
+.about-textsmoke-wrap {
+  position: absolute;
+  left: 26vw;
+  top: 30vw;
+  width: 18vw;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.about-textsmoke {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.about-smoke-label {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 70%;
+  font-family: "Lilita One", cursive;
+  font-size: 1.6vw;
+  color: #3c3c3c;
+  text-align: center;
+  line-height: 1.3;
+  pointer-events: none;
+}
+
+/* ── smok.png — small white cloud ── */
+.about-smok {
+  position: absolute;
+  left: 33.6vw;
+  top: 24.97vw;
+  width: 6.5vw;
+  height: auto;
+  transform: translate(-50%, -50%);
+  z-index: 7;
+  pointer-events: none;
+}
+
+
+/* ── Scene wrapper — positions imagesmoke cloud + video together ── */
+.about-scene {
+  position: absolute;
+  left: 70vw;
+  top: 26vw;
+  width: 40vw;
+  transform: translate(-50%, -50%);
+  z-index: 6;
+}
+
+/* imagesmoke.png — outer cloud frame (922x730) */
+.about-imagesmoke {
+  display: block;
+  width: 100%;
+  height: auto;
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* insidesmoke wrapper — mask applied HERE so the sliding video is clipped inside the cloud */
+.about-insidesmoke-wrap {
+  position: absolute;
+  top: 2.33%;
+  left: 1.57%;
+  width: 96.86%;
+  height: 95.34%;
+  z-index: 2;
+  overflow: hidden;
+  -webkit-mask-image: url("../assets/images/insidesmoke.png");
+  mask-image: url("../assets/images/insidesmoke.png");
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-position: center;
+  mask-position: center;
+}
+
+/* insidesmoke.png — visual reference layer (behind video) */
+.about-insidesmoke {
+  display: block;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Two videos slide simultaneously inside the masked wrapper */
+.about-scene-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 2;
+  transition: transform 0.55s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+}
+.vid-center {
+  transform: translateX(0);
+}
+.vid-right {
+  transform: translateX(100%);
+}
+.vid-left {
+  transform: translateX(-100%);
+}
+
+/* ── Complaint text fade via Swiper ── */
+.aboutSwiper .swiper-slide {
+  opacity: 0 !important;
+  transition: opacity 0.4s ease !important;
+  pointer-events: none;
+}
+.aboutSwiper .swiper-slide-active {
+  opacity: 1 !important;
+  pointer-events: auto;
+}
+
+/* ── Main complaint text ── */
+.about-complaint-text {
+  position: absolute;
+  left: 7.34vw; /* 141/1920 */
+  top: 50%;
+  transform: translateY(-50%);
+  top: 17.99vw; /* ~345/1920 */
+  width: 44vw;
+  font-family: "Jua", sans-serif;
+  font-size: 3.65vw; /* 70/1920 */
+  color: #ff0762;
+  line-height: 1.097;
+  z-index: 8;
+}
+
+/* ── Right dialogue bubble ── */
+.about-dialogue-right {
+  position: absolute;
+  left: 74.48vw; /* 1430/1920 */
+  top: 11.67vw; /* 224/1920 */
+  width: 12.29vw; /* 236/1920 */
+  height: 9.32vw; /* 179/1920 */
+  z-index: 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.about-dialogue-bubble-r {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+}
+.about-dialogue-text-r {
+  position: relative;
+  z-index: 1;
+  font-family: "Jua", sans-serif;
+  font-size: 1.2vw;
+  color: black;
+  text-align: center;
+  padding: 0 0.5vw;
+  line-height: 1.3;
+}
+
+/* ── Left dialogue bubble ── */
+.about-dialogue-left {
+  position: absolute;
+  left: 43.7vw; /* 839/1920 */
+  top: 16.3vw; /* 313/1920 */
+  width: 12.29vw; /* 236/1920 */
+  height: 9.32vw; /* 179/1920 */
+  z-index: 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.about-dialogue-bubble-l {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  transform: scaleX(-1);
+}
+/* Mirrored state — flips back to normal orientation */
+.about-dialogue-left.bubble-mirrored .about-dialogue-bubble-l {
+  transform: scaleX(1);
+}
+.about-dialogue-text-l {
+  position: relative;
+  z-index: 1;
+  font-family: "Jua", sans-serif;
+  font-size: 1.46vw;
+  color: black;
+  text-align: center;
+  padding: 0 0.5vw;
+  white-space: pre-line;
+  line-height: 1.2;
+}
+
+/* ── Navigation buttons ── */
+.about-nav-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3.7vw; /* 71/1920 */
+  height: 3.7vw;
+  z-index: 30;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.about-prev {
+  left: 41.51vw;
+} /* 797/1920 */
+.about-next {
+  left: 93.9vw;
+} /* 1803/1920 */
+
+.about-nav-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.about-nav-btn.swiper-button-disabled {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ── Pagination dots ── */
+.about-pagination {
+  position: absolute;
+  left: 60.63vw;
+  bottom: 6.46vw;
+  display: flex;
+  align-items: center;
+  gap: 1vw;
+  z-index: 30;
+  width: max-content;
+}
+.about-dot {
+  display: block;
+  width: 1.2vw;
+  height: 1.2vw;
+  border-radius: 50%;
+  background: #ffe207;
+  box-shadow: 0 0.18vw 0 rgba(0, 0, 0, 0.4);
+  cursor: pointer;
+  transition:
+    transform 0.2s,
+    background 0.2s,
+    box-shadow 0.2s;
+  flex-shrink: 0;
+}
+.about-dot.active {
+  background: #8a38f5;
+  box-shadow:
+    0 0 0 0.2vw white,
+    0 0.18vw 0 rgba(0, 0, 0, 0.3);
+  transform: scale(1.1);
+}
+
+/* ── Ground SVG ── */
+.about-ground {
+  position: absolute;
+  left: -9.11vw;
+  bottom: -22.31vw;
+  width: 113.89vw;
+  z-index: 4;
+  pointer-events: none;
+}

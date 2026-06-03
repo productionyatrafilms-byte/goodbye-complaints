@@ -1,0 +1,85 @@
+/* ── pranam.css ── */
+
+@font-face {
+  font-family: "Lilita One";
+  src: url("../assets/fonts/LilitaOne-Regular.ttf") format("truetype");
+}
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+}
+
+/* ── Canvas ── */
+.pranam-canvas {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ── Background: frontlayer.png ── */
+.pranam-bg {
+  position: absolute;
+  inset: 0;
+  background: url('../assets/images/frontlayer.png') center / cover no-repeat;
+  z-index: 0;
+}
+
+/* ── Back button — top left ── */
+.pranam-back {
+  position: absolute;
+  left: 3.23vw;
+  top: 3.23vw;
+  width: 4vw;
+  z-index: 10;
+  display: block;
+}
+.pranam-back img { width: 100%; display: block; }
+
+/* ── Card wrapper — centred ── */
+.pranam-card-wrap {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 36vw;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.pranam-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ── Pranam text — overlaid at top of card ── */
+.pranam-text {
+  position: absolute;
+  top: 16%;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "Lilita One", cursive;
+  font-size: 3.5vw;
+  color: #00826A;
+  white-space: nowrap;
+  text-align: center;
+  pointer-events: none;
+  z-index: 2;
+  -webkit-text-stroke: 0.08vw rgba(0,0,0,0.2);
+}
+
+/* ── Home button — inside card, bottom ── */
+.pranam-home {
+  position: absolute;
+  bottom: -4%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50%;
+  z-index: 10;
+  display: block;
+}
+.pranam-home img { width: 100%; display: block; }

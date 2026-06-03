@@ -1,0 +1,646 @@
+{
+  "navigation": {
+    "categories": [
+      {
+        "id": 0,
+        "en": "What is complain?",
+        "hi": "शिकायत क्या है?",
+        "gu": "ફરિયાદ શું છે?",
+        "page": "./what.html"
+      },
+      {
+        "id": 1,
+        "en": "What do we complain about?",
+        "hi": "हम कैसी शिकायते करते हैं ?",
+        "gu": "આપણે કેવા પ્રકારની ફરિયાદો કરીએ છીએ ?",
+        "page": "./about.html"
+      },
+      {
+        "id": 2,
+        "en": "Why do we Complain?",
+        "hi": "हम शिकायत क्यों करते हैं ?",
+        "gu": "આપણે ફરિયાદ કેમ કરીએ છીએ?",
+        "page": "./why.html"
+      },
+      {
+        "id": 3,
+        "en": "Effects of Complaining",
+        "hi": "शिकायत के नुकसान",
+        "gu": "ફરિયાદના નુકશાન",
+        "page": "./effects.html"
+      },
+      {
+        "id": 4,
+        "en": "What should we do instead?",
+        "hi": "शिकायत करने के बजाय हमें क्या करना चाहिए ?",
+        "gu": "ફરિયાદ કરવાને બદલે આપણે શું કરવું જોઈએ?",
+        "page": "./instead.html"
+      }
+    ],
+    "transitionLabels": {
+      "what.html": {
+        "en": "What is complain?",
+        "hi": "शिकायत क्या है?",
+        "gu": "ફરિયાદ શું છે?"
+      },
+      "about.html": {
+        "en": "What do we complain about?",
+        "hi": "हम कैसी शिकायते करते हैं ?",
+        "gu": "આપણે કેવા પ્રકારની ફરિયાદો કરીએ છીએ ?"
+      },
+      "why.html": {
+        "en": "Why do we Complain?",
+        "hi": "हम शिकायत क्यों करते हैं ?",
+        "gu": "આપણે ફરિયાદ કેમ કરીએ છીએ?"
+      },
+      "effects.html": {
+        "en": "Effects of Complaining",
+        "hi": "शिकायत के नुकसान",
+        "gu": "ફરિયાદના નુકશાન"
+      },
+      "instead.html": {
+        "en": "What should we do instead of complaining?",
+        "hi": "शिकायत करने के बजाय हमें क्या करना चाहिए ?",
+        "gu": "ફરિયાદ કરવાને બદલે આપણે શું કરવું જોઈએ?"
+      }
+    }
+  },
+  "what": {
+    "textsmoke": {
+      "en": "What is complain?",
+      "hi": "शिकायत क्या है?",
+      "gu": "ફરિયાદ શું છે?"
+    },
+    "pointText": {
+      "en": "To Complain means to express dissatisfaction or grief about something or someone",
+      "hi": "शिकायत करना मतलब किसी चीज या इंसान के लिए नापसंदगी जाहिर करना",
+      "gu": "ફરિયાદ કરવાનો અર્થ છે કોઈ વસ્તુ કે કોઈ વ્યક્તિ પ્રત્યે અસંતોષ કે અણગમો વ્યક્ત કરવો"
+    },
+    "videoFolder": "p1",
+    "video": "p1.mp4"
+  },
+  "about": {
+    "textsmoke": {
+      "en": "What do we complain about?",
+      "hi": "हम कैसी शिकायते करते हैं ?",
+      "gu": "આપણે કેવા પ્રકારની ફરિયાદો કરીએ છીએ ?"
+    },
+    "videoFolder": "p2",
+    "slides": [
+      {
+        "video": "1.mp4",
+        "text": {
+          "en": "He took my pencil",
+          "hi": "उसने मेरी पेंसिल ले ली",
+          "gu": "તેણે મારી પેન્સિલ લઈ લીધી"
+        },
+        "left": {
+          "en": "he took my pencil",
+          "hi": "उसने मेरी पेंसिल ले ली",
+          "gu": "તેણે મારી પેન્સિલ લઈ લીધી"
+        },
+        "right": {
+          "en": "Don't complain about small things",
+          "hi": "छोटी - छोटी बातों पर शिकायत न करें",
+          "gu": "નાની નાની વાતમાં ફરિયાદ ન કરવી"
+        },
+        "showRight": true,
+        "leftPos": {
+          "left": "49vw",
+          "top": "16.3vw"
+        },
+        "rightPos": {
+          "left": "80vw",
+          "top": "11.67vw"
+        }
+      },
+      {
+        "video": "2.mp4",
+        "text": {
+          "en": "He hit me",
+          "hi": "उसने मुझे मारा",
+          "gu": "તેણે મને માર્યું"
+        },
+        "left": {
+          "en": "he hit me",
+          "hi": "उसने मुझे मारा",
+          "gu": "તેણે મને માર્યું"
+        },
+        "right": {
+          "en": "but he apologised later",
+          "hi": "पर उसने बाद में माफी माँगी",
+          "gu": "પણ તેણે પછી માફી માંગી"
+        },
+        "showRight": true,
+        "leftPos": {
+          "left": "43.7vw",
+          "top": "16.3vw"
+        },
+        "rightPos": {
+          "left": "76vw",
+          "top": "10vw"
+        }
+      },
+      {
+        "video": "3.mp4",
+        "text": {
+          "en": "Mummy didn't cook my favourite food",
+          "hi": "माँ ने मेरा मनपसंद भोजन नहीं बनाया",
+          "gu": "મમ્મીએ મારું મનપસંદ ભોજન ન બનાવ્યું"
+        },
+        "bubble": false
+      },
+      {
+        "video": "4.mp4",
+        "text": {
+          "en": "Papa didn't take me out",
+          "hi": "पापा मुझे घुमाने नहीं ले गए",
+          "gu": "પપ્પા મને ફરવા ન લઈ ગયા"
+        },
+        "left": {
+          "en": "papa didn't take me out",
+          "hi": "पापा मुझे घुमाने नहीं ले गए",
+          "gu": "પપ્પા મને ફરવા ન લઈ ગયા"
+        },
+        "showRight": false,
+        "mirrorBubble": true,
+        "leftPos": {
+          "left": "77.7vw",
+          "top": "8vw"
+        },
+        "rightPos": {
+          "left": "74.48vw",
+          "top": "11.67vw"
+        }
+      },
+      {
+        "video": "5.mp4",
+        "text": {
+          "en": "My friends don't play with me",
+          "hi": "मेरा दोस्त मेरे साथ खेलता नहीं",
+          "gu": "મારા મિત્રો મારી સાથે નથી રમતા"
+        },
+        "bubble": false
+      },
+      {
+        "video": "6.mp4",
+        "text": {
+          "en": "He got more, I didn't get any",
+          "hi": "उसे ज्यादा मिला, मुझे कुछ नहीं मिला",
+          "gu": "એને વધારે મળ્યું, મને કાંઈ ન મળ્યું"
+        },
+        "left": {
+          "en": "he got more, I didn't get any",
+          "hi": "उसे ज्यादा मिला, मुझे कुछ नहीं मिला",
+          "gu": "એને વધારે મળ્યું, મને કાંઈ ન મળ્યું"
+        },
+        "showRight": false,
+        "mirrorBubble": true,
+        "leftPos": {
+          "left": "80vw",
+          "top": "16vw"
+        },
+        "rightPos": {
+          "left": "74.48vw",
+          "top": "11.67vw"
+        }
+      },
+      {
+        "video": "7.mp4",
+        "text": {
+          "en": "My friend has a video game and I don't",
+          "hi": "मेरे दोस्त के पास वीडियो गेम है, मेरे पास नहीं",
+          "gu": "મારા મિત્ર પાસે વિડિઓ ગેમ છે, મારી પાસે નથી"
+        },
+        "left": {
+          "en": "my friend has a video game",
+          "hi": "मेरे दोस्त के पास वीडियो गेम है, मेरे पास नहीं",
+          "gu": "મારા મિત્ર પાસે વિડિઓ ગેમ છે, મારી પાસે નથી"
+        },
+        "showRight": false,
+        "leftPos": {
+          "left": "60vw",
+          "top": "9vw"
+        },
+        "rightPos": {
+          "left": "74.48vw",
+          "top": "11.67vw"
+        }
+      },
+      {
+        "video": "8.mp4",
+        "text": {
+          "en": "I don't like this food",
+          "hi": "मुझे यह खाना पसंद नहीं",
+          "gu": "મને આ ખાવાનું નથી ગમતું."
+        },
+        "left": {
+          "en": "I don't like this food",
+          "hi": "मुझे यह खाना पसंद नहीं",
+          "gu": "મને આ ખાવાનું નથી ગમતું."
+        },
+        "showRight": false,
+        "mirrorBubble": true,
+        "leftPos": {
+          "left": "80vw",
+          "top": "16.3vw"
+        },
+        "rightPos": {
+          "left": "74.48vw",
+          "top": "11.67vw"
+        }
+      },
+      {
+        "video": "9.mp4",
+        "text": {
+          "en": "My sibling has new clothes, and I don't",
+          "hi": "मेरे भाई / बहन के पास नए कपड़े  है, मेरे पास नहीं हैं",
+          "gu": "મારા ભાઈ/બેન પાસે નવા કપડાં છે, મારી પાસે નથી"
+        },
+        "left": {
+          "en": "my sibling has new clothes",
+          "hi": "मेरे भाई / बहन के पास नए कपड़े  है",
+          "gu": "મારા ભાઈ/બેન પાસે નવા કપડાં છે"
+        },
+        "showRight": false,
+        "leftPos": {
+          "left": "64vw",
+          "top": "9vw"
+        },
+        "rightPos": {
+          "left": "74.48vw",
+          "top": "11.67vw"
+        }
+      },
+      {
+        "video": "10.mp4",
+        "text": {
+          "en": "Papa didn't buy me the new game",
+          "hi": "पापा ने मेरे लिए नया गेम नहीं खरीदा",
+          "gu": "પપ્પાએ મારી માટે નવી ગેમ ન ખરીદી."
+        },
+        "left": {
+          "en": "papa didn't buy the new game",
+          "hi": "पापा ने मेरे लिए नया गेम नहीं खरीदा",
+          "gu": "પપ્પાએ મારી માટે નવી ગેમ ન ખરીદી."
+        },
+        "showRight": false,
+        "mirrorBubble": true,
+        "leftPos": {
+          "left": "80vw",
+          "top": "18vw"
+        },
+        "rightPos": {
+          "left": "74.48vw",
+          "top": "11.67vw"
+        }
+      }
+    ]
+  },
+  "why": {
+    "textsmoke": {
+      "en": "Why do we Complain?",
+      "hi": "हम शिकायत क्यों करते हैं ?",
+      "gu": "આપણે ફરિયાદ કેમ કરીએ છીએ?"
+    },
+    "videoFolder": "p3",
+    "slides": [
+      {
+        "video": "1.mp4",
+        "text": {
+          "en": "When we compare ourselves with others",
+          "hi": "जब हम अपनी तुलना दूसरों से करते है",
+          "gu": "જ્યારે આપણે આપણી જાતને બીજાઓ સાથે સરખાવીએ છીએ"
+        },
+        "left": {
+          "en": "He has more toys than I do",
+          "hi": "उसके पास मुझसे ज्यादा खिलौने है",
+          "gu": "તેની પાસે મારા કરતાં વધુ રમકડાં છે"
+        },
+        "showRight": false,
+        "leftPos": {
+          "left": "58vw",
+          "top": "12vw"
+        },
+        "rightPos": {
+          "left": "74.48vw",
+          "top": "11.67vw"
+        }
+      },
+      {
+        "video": "2.mp4",
+        "text": {
+          "en": "When we are greedy for more stuff",
+          "hi": "जब हमें ज्यादा पाने का लालच होता है",
+          "gu": "જ્યારે આપણને વધુ મેળવવાની લાલચ હોય છે"
+        },
+        "left": {
+          "en": "I want more toys",
+          "hi": "मुझे और खिलौने चाहिए",
+          "gu": "મારે વધુ રમકડાં જોઈએ છે"
+        },
+        "showRight": false,
+        "leftPos": {
+          "left": "75vw",
+          "top": "10vw"
+        },
+        "rightPos": {
+          "left": "74.48vw",
+          "top": "11.67vw"
+        }
+      },
+      {
+        "video": "3.mp4",
+        "text": {
+          "en": "When we are dissatisfied with what we have",
+          "hi": "जब हमारे पास जो है उससे हम असंतुष्ट हैं",
+          "gu": "જ્યારે આપણી પાસે જે છે તેનાથી આપણે અસંતુષ્ટ હોઈએ છીએ"
+        },
+        "left": {
+          "en": "I hate my clothes",
+          "hi": "मुझे अपने कपड़ों से नफरत है",
+          "gu": "મને મારા કપડાંથી નફરત છે"
+        },
+        "showRight": false,
+        "leftPos": {
+          "right": "10vw",
+          "top": "10vw"
+        },
+        "rightPos": {
+          "left": "74.48vw",
+          "top": "11.67vw"
+        }
+      },
+      {
+        "video": "4.mp4",
+        "text": {
+          "en": "When we lack tolerance",
+          "hi": "जब हमारें में सहनशीलता की कमी होती है",
+          "gu": "જ્યારે આપણામાં સહનશીલતાનો અભાવ હોય છે"
+        },
+        "left": {
+          "en": "Why are you not playing hide and seek with me?",
+          "hi": "आप मेरे साथ लुका - छिपी क्यों नहीं खेल रहे",
+          "gu": "તમે મારી સાથે સંતાકૂકડી કેમ નથી રમતા?"
+        },
+        "right": {
+          "en": "I want to play with my doll",
+          "hi": "मैं अपनी गुड़िया के साथ खेलना चाहती हूँ",
+          "gu": "હું મારી ઢીંગલી સાથે રમવા ઇચ્છુ છું"
+        },
+        "showRight": true,
+        "leftPos": {
+          "left": "60vw",
+          "top": "10vw"
+        },
+        "rightPos": {
+          "left": "62vw",
+          "top": "20vw"
+        }
+      },
+      {
+        "video": "5.mp4",
+        "text": {
+          "en": "When we expect a lot from others",
+          "hi": "जब हम दूसरों से ज्यादा उम्मीदें रखते हैं",
+          "gu": "જ્યારે આપણે બીજા પાસેથી વધારે અપેક્ષાઓ રાખીએ છીએ"
+        },
+        "left": {
+          "en": "Mummy didn't take me to the park",
+          "hi": "माँ मुझे पार्क में नहीं ले गईं",
+          "gu": "મમ્મી મને બાગમાં ફરવા ન લઈ ગઈ"
+        },
+        "showRight": false,
+        "leftPos": {
+          "left": "66vw",
+          "top": "8vw"
+        },
+        "rightPos": {
+          "left": "74.48vw",
+          "top": "11.67vw"
+        }
+      },
+      {
+        "video": "6.mp4",
+        "text": {
+          "en": "When we always search for what is lacking",
+          "hi": "जब हम हमेशा कमी ढूँढ़ते हैं",
+          "gu": "જયારે આપણે હમેંશા ખામીઓ ગોતીએ છીએ"
+        },
+        "left": {
+          "en": "I don't have any good outfits",
+          "hi": "मेरे पास कोई अच्छा गेम नहीं है",
+          "gu": "મારી પાસે કોઈ સારી ગેમ નથી"
+        },
+        "showRight": false,
+        "leftPos": {
+          "left": "65vw",
+          "top": "16.3vw"
+        },
+        "rightPos": {
+          "left": "74.48vw",
+          "top": "11.67vw"
+        }
+      }
+    ]
+  },
+  "effects": {
+    "textsmoke": {
+      "en": "Effects of Complaining",
+      "hi": "शिकायत के नुकसान",
+      "gu": "ફરિયાદના નુકશાન"
+    },
+    "videoFolder": "p4",
+    "slides": [
+      {
+        "video": "1.mp4",
+        "text": {
+          "en": "We feel sad if we don't get what we want",
+          "hi": "हमें जो चाहिए जब वह नहीं मिलता तो हम दुःखी हो जाते हैं",
+          "gu": "આપણને જે જોઈએ છે તે નથી મળતું ત્યારે આપણે દુઃખી થઈ જઈએ છીએ"
+        },
+        "left": {
+          "en": "I want to buy new shoes",
+          "hi": "मैं नए जूते खरीदना चाहता हूँ",
+          "gu": "હું નવા પગરખાં ખરીદવા ઈચ્છું છું."
+        },
+        "showRight": false,
+        "mirrorBubble": true,
+        "leftPos": {
+          "left": "75.7vw",
+          "top": "13.3vw"
+        },
+        "rightPos": {
+          "left": "74.48vw",
+          "top": "11.67vw"
+        }
+      },
+      {
+        "video": "2.mp4",
+        "text": {
+          "en": "We do not appreciate what we already have",
+          "hi": "जो हमारे पास है उसकी हम कदर नहीं करते",
+          "gu": "આપણી પાસે જે છે એની આપણે કદર કરતા નથી"
+        },
+        "left": {
+          "en": "I want new colour pencils. these r not good",
+          "hi": "मुझे नयी कलर पेंसिल चाहिए। ये अच्छे नहीं हैं",
+          "gu": "આ પેન્સિલ સારી નથી. મને  નવી કલર પેન્સિલ જોઈએ છે"
+        },
+        "showRight": false,
+        "mirrorBubble": true,
+        "leftPos": {
+          "left": "75vw",
+          "top": "12vw"
+        },
+        "rightPos": {
+          "left": "74.48vw",
+          "top": "11.67vw"
+        }
+      },
+      {
+        "video": "3.mp4",
+        "text": {
+          "en": "Our friends do not mingle with us",
+          "hi": "हमारे दोस्त हम से घुलते - मिलते नहीं",
+          "gu": "આપણા  મિત્રો આપણી સાથે ભળતા નથી"
+        },
+        "left": {
+          "en": "Why are you not talking to me?",
+          "hi": "क्यों तुम मुझसे बात नहीं कर रही हो?",
+          "gu": "તું કેમ મારી સાથે વાત નથી કરતી?"
+        },
+        "right": {
+          "en": "Because you are always complaining",
+          "hi": "क्योंकि तुम हमेशा शिकायत करते हो",
+          "gu": "કારણકે તું હંમેશા ફરિયાદ જ કરે છે"
+        },
+        "showRight": true,
+        "leftPos": {
+          "left": "50vw",
+          "top": "13vw"
+        },
+        "rightPos": {
+          "left": "80vw",
+          "top": "11.67vw"
+        }
+      },
+      {
+        "video": "4.mp4",
+        "text": {
+          "en": "Complaining makes us irritated and everyone dislikes us",
+          "hi": "शिकायत से हम चिड़चिड़े हो जाते हैं और लोग हमें नापसंद करते हैं",
+          "gu": "ફરિયાદથી આપણે ચીડિયા બની જઈએ છીએ અને લોકો આપણને નાપસંદ કરે છે"
+        },
+        "bubble": false
+      }
+    ]
+  },
+  "instead": {
+    "textsmoke": {
+      "en": "What should we do instead?",
+      "hi": "शिकायत करने के बजाय हमें क्या करना चाहिए ?",
+      "gu": "ફરિયાદ કરવાને બદલે આપણે શું કરવું જોઈએ?"
+    },
+    "videoFolder": "p5",
+    "nextPage": "./pranam.html",
+    "slides": [
+      {
+        "video": "1.mp4",
+        "text": {
+          "en": "We must adjust in all situations",
+          "hi": "परिस्थितियों के हिसाब से हमें खुद को ढाल लेना चाहिए",
+          "gu": "આપણે આપણી જાતને સંજોગોને અનુરૂપ બનાવવી જોઈએ"
+        },
+        "left": {
+          "en": "Its ok mom, we will go to the park next time",
+          "hi": "ठीक है माँ, हमअगली बार पार्क जायेंगे",
+          "gu": "ઠીક છે મમ્મી, આપણે પછીથી બાગમાં જાશું"
+        },
+        "mirrorBubble": true,
+        "leftPos": {
+          "left": "63.7vw",
+          "top": "10vw"
+        }
+      },
+      {
+        "video": "2.mp4",
+        "text": {
+          "en": "We must let go if things are not perfect",
+          "hi": "यदि चीजें हमारे हिसाब से नहीं हैं, तब भी हमें समाधान करना चाहिए",
+          "gu": "જો વસ્તુઓ આપણા મુજબની નથી, તો  આપણે સમાધાન કરી લેવું જોઈએ"
+        },
+        "left": {
+          "en": "I did not like\nthe food but I finished it anyway",
+          "hi": "खाना मेरा पसंदीदा नहीं था लेकिन मैंने इसे पूरा कर दिया",
+          "gu": "મારું ભાવતું ખાવાનું ન હતું છતાં મેં તે પૂરું કર્યું."
+        },
+        "mirrorBubble": true,
+        "leftPos": {
+          "left": "70vw",
+          "top": "10vw"
+        }
+      },
+      {
+        "video": "3.mp4",
+        "text": {
+          "en": "We must appreciate what we have",
+          "hi": "हमारे पास जो है उसकी कदर करनी चाहिए",
+          "gu": "આપણી પાસે જે છે તેની આપણે કદર કરવી જોઈએ"
+        },
+        "left": {
+          "en": "I have lot of toys",
+          "hi": "मेरे पास बहुत सारे खिलौने हैं",
+          "gu": "મારી પાસે બહુ બધાં રમકડાં છે"
+        },
+        "mirrorBubble": false,
+        "leftPos": {
+          "left": "56vw",
+          "top": "10vw"
+        }
+      },
+      {
+        "video": "4.mp4",
+        "text": {
+          "en": "We should find contentment by considering those who lack what we possess",
+          "hi": "जिन लोग के पास हमारे जितना भी नहीं है उसका विचार करके हमें संतोषी बनना चाहिए",
+          "gu": "જેમની પાસે આપણા જેટલું પણ નથી તેનો વિચાર કરીને આપણે સંતોષી બનવું જોઈએ."
+        },
+        "left": {
+          "en": "I am grateful for everything I have",
+          "hi": "मेरे पास जो कुछ भी है उसके लिए मैं आभारी हूं",
+          "gu": "મારી પાસે જે કાંઈ પણ છે એની માટે હું આભારી છું"
+        },
+        "mirrorBubble": true,
+        "leftPos": {
+          "left": "65vw",
+          "top": "16.3vw"
+        }
+      },
+      {
+        "video": "5.mp4",
+        "text": {
+          "en": "We must look at the positive side of our friends instead of complaining about them",
+          "hi": "हमें अपने दोस्तों के बारे में शिकायत करने के बजाय उनके सकारात्मक पक्ष को देखना चाहिए",
+          "gu": "આપણે આપણા મિત્રો વિશે ફરિયાદ કરવાને બદલે તેમની સકારાત્મક બાજુ જોવી જોઈએ"
+        },
+        "left": {
+          "en": "Thank you for always helping me",
+          "hi": "हमेशा मेरी मदद करने के लिए धन्यवाद",
+          "gu": "હંમેશા મારી સહાય કરવા માટે આભાર"
+        },
+        "mirrorBubble": true,
+        "leftPos": {
+          "left": "68vw",
+          "top": "9vw"
+        }
+      }
+    ]
+  },
+  "pranam": {
+    "text": "Pranam",
+    "color": "#00826A",
+    "backPage": "./instead.html",
+    "homePage": "./home.html"
+  }
+}

@@ -1,0 +1,436 @@
+﻿﻿<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Why do we Complain? - Say Goodbye to Complaints</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="./css/about.css" />
+    <link rel="stylesheet" href="./css/what.css" />
+  </head>
+  <body id="body">
+    <!-- Language Selector -->
+    <div id="langSelect">
+      <div id="language">
+        <label
+          ><input
+            type="radio"
+            onclick="val('English')"
+            name="lang"
+            id="en"
+            value="English"
+          /><span>E</span></label
+        >
+        <label
+          ><input
+            type="radio"
+            onclick="val('Hindi')"
+            name="lang"
+            id="hi"
+            value="Hindi"
+          /><span>H</span></label
+        >
+        <label
+          ><input
+            type="radio"
+            onclick="val('Gujrati')"
+            name="lang"
+            id="gu"
+            value="Gujrati"
+          /><span>G</span></label
+        >
+      </div>
+    </div>
+
+    <!-- Home Button -->
+    <a href="./home.html" class="home-btn about-home-btn">
+      <img src="./assets/images/backbtn.png" alt="back" />
+    </a>
+
+    <div class="about-canvas">
+      <div class="about-bg"></div>
+
+      <!-- Title bar -->
+      <div class="about-title-bar">
+        <img
+          src="./assets/images/titlebanner.png"
+          alt=""
+          class="about-title-banner"
+        />
+        <p class="about-title-text">
+          <span class="english">Say Goodbye to Complaints</span>
+          <span class="hindi">शिकायतों को अलविदा कहें</span>
+          <span class="gujrati">ફરિયાદોને અલવિદા કહો</span>
+        </p>
+      </div>
+
+      <!-- Category sidebar — button 3 active -->
+      <div class="about-cats">
+        <div class="about-cat-btn" data-cat="0">
+          <div class="about-cat-face"><span class="about-cat-num">1</span></div>
+          <div class="about-cat-label">
+            <span class="english">What is complain?</span>
+            <span class="hindi">शिकायत क्या है?</span>
+            <span class="gujrati">ફરિયાદ શું છે?</span>
+          </div>
+        </div>
+        <div class="about-cat-btn" data-cat="1">
+          <div class="about-cat-face"><span class="about-cat-num">2</span></div>
+          <div class="about-cat-label">
+            <span class="english">What do we complain about?</span>
+            <span class="hindi">हम कैसी शिकायते करते हैं?</span>
+            <span class="gujrati">આપણે કેવા પ્રકારની ફરિયાદો કરીએ?</span>
+          </div>
+        </div>
+        <div class="about-cat-btn" data-cat="2">
+          <div class="about-cat-face"><span class="about-cat-num">3</span></div>
+          <div class="about-cat-label">
+            <span class="english">Why do we Complain?</span>
+            <span class="hindi">हम शिकायत क्यों करते हैं?</span>
+            <span class="gujrati">આપણે ફરિયાદ કેમ કરીએ?</span>
+          </div>
+        </div>
+        <div class="about-cat-btn" data-cat="3">
+          <div class="about-cat-face"><span class="about-cat-num">4</span></div>
+          <div class="about-cat-label">
+            <span class="english">Effects of Complaining</span>
+            <span class="hindi">शिकायत के नुकसान</span>
+            <span class="gujrati">ફરિયાદના નુકશાન</span>
+          </div>
+        </div>
+        <div class="about-cat-btn active" data-cat="4">
+          <div class="about-cat-face"><span class="about-cat-num">5</span></div>
+          <div class="about-cat-label">
+            <span class="english">What should we do instead?</span>
+            <span class="hindi">शिकायत की जगह क्या करें?</span>
+            <span class="gujrati">ફરિયાદ ને બદલે શું કરવું?</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- smok cloud -->
+      <img src="./assets/images/smok.png" alt="" class="about-smok" />
+
+      <!-- imagesmoke scene — video swaps on slide change -->
+      <div class="about-scene">
+        <img
+          src="./assets/images/imagesmoke.png"
+          alt=""
+          class="about-imagesmoke"
+        />
+        <div class="about-insidesmoke-wrap">
+          <img
+            src="./assets/images/insidesmoke.png"
+            alt=""
+            class="about-insidesmoke"
+          />
+          <video
+            class="about-scene-video vid-center"
+            id="videoA"
+            autoplay
+            muted
+            loop
+            playsinline
+          >
+            <source src="./assets/images/p3/1.mp4" type="video/mp4" />
+          </video>
+          <video
+            class="about-scene-video vid-right"
+            id="videoB"
+            autoplay
+            muted
+            loop
+            playsinline
+          >
+            <source src="" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+
+      <!-- Left dialogue bubble -->
+      <div class="about-dialogue-left" id="whyDialogueLeft">
+        <img
+          src="./assets/images/speech-left.svg"
+          alt=""
+          class="about-dialogue-bubble-l"
+        />
+        <p class="about-dialogue-text-l" id="whyLeftText"></p>
+      </div>
+
+      <!-- Right dialogue bubble (slide 4 only) -->
+      <div
+        class="about-dialogue-right"
+        id="whyDialogueRight"
+        style="display: none"
+      >
+        <img
+          src="./assets/images/dialogues.svg"
+          alt=""
+          class="about-dialogue-bubble-r"
+        />
+        <p class="about-dialogue-text-r" id="whyRightText"></p>
+      </div>
+
+      <!-- textsmoke — Why do we Complain? -->
+      <div class="about-textsmoke-wrap">
+        <img
+          src="./assets/images/textsmoke.png"
+          alt=""
+          class="about-textsmoke"
+        />
+        <div class="about-smoke-label">
+          <span class="english">Why do we Complain?</span>
+          <span class="hindi">हम शिकायत क्यों करते हैं?</span>
+          <span class="gujrati">આપણે ફરિયાદ શા માટે કરીએ?</span>
+        </div>
+      </div>
+
+      <!-- SWIPER — 6 slides -->
+      <div class="swiper aboutSwiper">
+        <div class="swiper-wrapper">
+          <div class="swiper-slide">
+            <div class="about-complaint-text what-point-text">
+              <span class="english">When we compare ourselves with others</span>
+              <span class="hindi">जब हम खुद की तुलना दूसरों से करते हैं</span>
+              <span class="gujrati"
+                >જ્યારે આપણે પોતાની સરખામણી બીજા સાથે કરીએ</span
+              >
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="about-complaint-text what-point-text">
+              <span class="english">When we are greedy for more stuff</span>
+              <span class="hindi">जब हम और चीज़ों के लिए लालची होते हैं</span>
+              <span class="gujrati"
+                >જ્યારે આપણે વધારે વસ્તુઓ માટે લાલચ રાખીએ</span
+              >
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="about-complaint-text what-point-text">
+              <span class="english"
+                >When we are dissatisfied with what we have</span
+              >
+              <span class="hindi"
+                >जब हम जो हमारे पास है उससे असंतुष्ट होते हैं</span
+              >
+              <span class="gujrati"
+                >જ્યારે આપણે જે છે તેનાથી અસંતુષ્ટ હોઈએ</span
+              >
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="about-complaint-text what-point-text">
+              <span class="english">When we lack tolerance</span>
+              <span class="hindi">जब हममें सहनशीलता की कमी होती है</span>
+              <span class="gujrati">જ્યારે આપણામાં સહનશક્તિ ઓછી હોય</span>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="about-complaint-text what-point-text">
+              <span class="english">When we expect a lot from others</span>
+              <span class="hindi"
+                >जब हम दूसरों से बहुत ज़्यादा उम्मीद रखते हैं</span
+              >
+              <span class="gujrati"
+                >જ્યારે આપણે બીજા પાસેથી ઘણી અપેક્ષા રાખીએ</span
+              >
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="about-complaint-text what-point-text">
+              <span class="english"
+                >When we always search for what is lacking</span
+              >
+              <span class="hindi">जब हम हमेशा कमियाँ ढूंढते रहते हैं</span>
+              <span class="gujrati"
+                >જ્યારે આપણે હંમેશા ખૂટતું શોધ્યા કરીએ</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation -->
+      <button class="about-nav-btn about-prev" id="whyPrev">
+        <img src="./assets/images/prev.png" alt="prev" class="about-nav-img" />
+      </button>
+      <button class="about-nav-btn about-next" id="whyNext">
+        <img src="./assets/images/next.png" alt="next" class="about-nav-img" />
+      </button>
+
+      <!-- Pagination dots -->
+      <div class="about-pagination" id="whyPagination"></div>
+
+      <!-- Ground -->
+      <img src="./assets/images/ground.svg" alt="" class="about-ground" />
+    </div>
+
+    <script src="./js/jquery-3.7.1.js"></script>
+    <script src="./js/swiper-bundle.min.js"></script>
+    <script src="./js/custom.js"></script>
+    <script>
+      // Always start at slide 0
+      history.replaceState(null, "", window.location.pathname);
+
+      var slideVideos = ["1.mp4", "2.mp4", "3.mp4", "4.mp4", "5.mp4", "6.mp4"];
+      var activeId = "A";
+      var prevIndex = 0;
+
+      // Bubble text & positions per slide
+      var slideData = [
+        {
+          left: { en: "He has more toys than I do", hi: "उसके पास मुझसे ज्यादा खिलौने है", gu: "તેની પાસે મારા કરતાં વધુ રમકડાં છે" },
+          showRight: false,
+          right: { en: "", hi: "", gu: "" },
+          leftPos: { left: "58vw", top: "12vw" },
+          rightPos: { left: "74.48vw", top: "11.67vw" },
+        },
+        {
+          left: { en: "I want more toys", hi: "मुझे और खिलौने चाहिए", gu: "મારે વધુ રમકડાં જોઈએ છે" },
+          showRight: false,
+          right: { en: "", hi: "", gu: "" },
+          leftPos: { left: "75vw", top: "10vw" },
+          rightPos: { left: "74.48vw", top: "11.67vw" },
+        },
+        {
+          left: { en: "I hate my clothes", hi: "मुझे अपने कपड़ों से नफरत है", gu: "મને મારા કપડાંથી નફરત છે" },
+          showRight: false,
+          right: { en: "", hi: "", gu: "" },
+          leftPos: { right: "10vw", top: "10vw" },
+          rightPos: { left: "74.48vw", top: "11.67vw" },
+        },
+        {
+          left: { en: "Why are you not playing hide and seek with me?", hi: "आप मेरे साथ लुका - छिपी क्यों नहीं खेल रहे", gu: "તમે મારી સાથે સંતાકૂકડી કેમ નથી રમતા?" },
+          showRight: true,
+          right: { en: "I want to play with my doll", hi: "मैं अपनी गुड़िया के साथ खेलना चाहती हूँ", gu: "હું મારી ઢીંગલી સાથે રમવા ઇચ્છુ છું" },
+          leftPos: { left: "60vw", top: "10vw" },
+          rightPos: { left: "62vw", top: "20vw" },
+        },
+        {
+          left: { en: "Mummy didn't take me to the park", hi: "माँ मुझे पार्क में नहीं ले गईं", gu: "મમ્મી મને બાગમાં ફરવા ન લઈ ગઈ" },
+          showRight: false,
+          right: { en: "", hi: "", gu: "" },
+          leftPos: { left: "66vw", top: "8vw" },
+          rightPos: { left: "74.48vw", top: "11.67vw" },
+        },
+        {
+          left: { en: "I don't have any good outfits", hi: "मेरे पास कोई अच्छा गेम नहीं है", gu: "મારી પાસે કોઈ સારી ગેમ નથી" },
+          showRight: false,
+          right: { en: "", hi: "", gu: "" },
+          leftPos: { left: "65vw", top: "16.3vw" },
+          rightPos: { left: "74.48vw", top: "11.67vw" },
+        },
+      ];
+
+      var swiper = new Swiper(".aboutSwiper", {
+        effect: "fade",
+        fadeEffect: { crossFade: true },
+        initialSlide: 0,
+        slidesPerView: 1,
+        speed: 400,
+        loop: false,
+        grabCursor: false,
+        allowTouchMove: false,
+        simulateTouch: false,
+        keyboard: { enabled: false },
+        navigation: { nextEl: "#whyNext", prevEl: "#whyPrev" },
+      });
+
+      // Build dots
+      var pagination = document.getElementById("whyPagination");
+      for (var i = 0; i < slideVideos.length; i++) {
+        var dot = document.createElement("span");
+        dot.className = "about-dot" + (i === 0 ? " active" : "");
+        dot.dataset.index = i;
+        pagination.appendChild(dot);
+      }
+
+      function updateSlide(index) {
+        var direction = index >= prevIndex ? "next" : "prev";
+        var isNext = direction === "next";
+
+        var current = document.getElementById("video" + activeId);
+        var standby = document.getElementById(
+          "video" + (activeId === "A" ? "B" : "A"),
+        );
+
+        standby.querySelector("source").src =
+          "./assets/images/p3/" + slideVideos[index];
+        standby.load();
+
+        standby.style.transition = "none";
+        standby.className =
+          "about-scene-video " + (isNext ? "vid-right" : "vid-left");
+        void standby.offsetWidth;
+        standby.style.transition = "";
+
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            current.className =
+              "about-scene-video " + (isNext ? "vid-left" : "vid-right");
+            standby.className = "about-scene-video vid-center";
+            standby.play();
+          });
+        });
+
+        setTimeout(function () {
+          activeId = activeId === "A" ? "B" : "A";
+        }, 580);
+
+        // ── Bubbles ──
+        updateDialogue(slideData[index]);
+
+        // ── Dots ──
+        document.querySelectorAll(".about-dot").forEach(function (d, i) {
+          d.classList.toggle("active", i === index);
+        });
+
+        prevIndex = index;
+      }
+
+      function updateDialogue(data) {
+        var langMap = { "English": "en", "Hindi": "hi", "Gujrati": "gu" };
+        var langKey = langMap[sessionStorage.getItem("lang")] || "en";
+        var leftEl = document.getElementById("whyDialogueLeft");
+        var rightEl = document.getElementById("whyDialogueRight");
+
+        leftEl.style.display = "flex";
+        document.getElementById("whyLeftText").textContent = typeof data.left === "object" ? (data.left[langKey] || data.left.en) : data.left;
+        leftEl.style.left = data.leftPos.left;
+        leftEl.style.top = data.leftPos.top;
+
+        rightEl.style.display = data.showRight ? "flex" : "none";
+        if (data.showRight) {
+          document.getElementById("whyRightText").textContent = typeof data.right === "object" ? (data.right[langKey] || data.right.en) : data.right;
+          rightEl.style.left = data.rightPos.left;
+          rightEl.style.top = data.rightPos.top;
+        }
+      }
+
+      var _origVal = val;
+      val = function(selectedLang) {
+        _origVal(selectedLang);
+        if (typeof updateDialogue === "function" && typeof swiper !== "undefined") {
+          updateDialogue(slideData[swiper.activeIndex]);
+        }
+      };
+
+      updateSlide(0);
+      swiper.on("slideChange", function () {
+        updateSlide(swiper.activeIndex);
+      });
+
+      pagination.addEventListener("click", function (e) {
+        if (e.target.classList.contains("about-dot"))
+          swiper.slideTo(parseInt(e.target.dataset.index));
+      });
+    </script>
+  </body>
+</html>

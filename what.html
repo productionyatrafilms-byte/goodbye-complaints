@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>What is Complain? - Say Goodbye to Complaints</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/about.css" />
+    <link rel="stylesheet" href="./css/what.css" />
+  </head>
+  <body id="body">
+
+    <!-- Language Selector -->
+    <div id="langSelect">
+      <div id="language">
+        <label><input type="radio" onclick="val('English')" name="lang" id="en" value="English" /><span>E</span></label>
+        <label><input type="radio" onclick="val('Hindi')" name="lang" id="hi" value="Hindi" /><span>H</span></label>
+        <label><input type="radio" onclick="val('Gujrati')" name="lang" id="gu" value="Gujrati" /><span>G</span></label>
+      </div>
+    </div>
+
+    <!-- Home Button -->
+    <a href="./home.html" class="home-btn about-home-btn">
+      <img src="./assets/images/backbtn.png" alt="back" />
+    </a>
+
+    <div class="about-canvas">
+
+      <div class="about-bg"></div>
+
+      <!-- Title bar -->
+      <div class="about-title-bar">
+        <img src="./assets/images/titlebanner.png" alt="" class="about-title-banner" />
+        <p class="about-title-text">
+          <span class="english">Say Goodbye to Complaints</span>
+          <span class="hindi">शिकायतों को अलविदा कहें</span>
+          <span class="gujrati">ફરિયાદોને અલવિદા કહો</span>
+        </p>
+      </div>
+
+      <!-- Category sidebar — button 1 active -->
+      <div class="about-cats">
+        <div class="about-cat-btn active" data-cat="0">
+          <div class="about-cat-face"><span class="about-cat-num">1</span></div>
+          <div class="about-cat-label">
+            <span class="english">What is complain?</span>
+            <span class="hindi">शिकायत क्या है?</span>
+            <span class="gujrati">ફરિયાદ શું છે?</span>
+          </div>
+        </div>
+        <div class="about-cat-btn" data-cat="1">
+          <div class="about-cat-face"><span class="about-cat-num">2</span></div>
+          <div class="about-cat-label">
+            <span class="english">What do we complain about?</span>
+            <span class="hindi">हम कैसी शिकायते करते हैं?</span>
+            <span class="gujrati">આપણે કેવા પ્રકારની ફરિયાદો કરીએ?</span>
+          </div>
+        </div>
+        <div class="about-cat-btn" data-cat="2">
+          <div class="about-cat-face"><span class="about-cat-num">3</span></div>
+          <div class="about-cat-label">
+            <span class="english">Why do we Complain?</span>
+            <span class="hindi">हम शिकायत क्यों करते हैं?</span>
+            <span class="gujrati">આપણે ફરિયાદ કેમ કરીએ?</span>
+          </div>
+        </div>
+        <div class="about-cat-btn" data-cat="3">
+          <div class="about-cat-face"><span class="about-cat-num">4</span></div>
+          <div class="about-cat-label">
+            <span class="english">Effects of Complaining</span>
+            <span class="hindi">शिकायत के नुकसान</span>
+            <span class="gujrati">ફરિયાદના નુકશાન</span>
+          </div>
+        </div>
+        <div class="about-cat-btn" data-cat="4">
+          <div class="about-cat-face"><span class="about-cat-num">5</span></div>
+          <div class="about-cat-label">
+            <span class="english">What should we do instead?</span>
+            <span class="hindi">शिकायत की जगह क्या करें?</span>
+            <span class="gujrati">ફરિયાદ ને બદલે શું કરવું?</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- smok cloud -->
+      <img src="./assets/images/smok.png" alt="" class="about-smok" />
+
+      <!-- imagesmoke scene with p1 video -->
+      <div class="about-scene">
+        <img src="./assets/images/imagesmoke.png" alt="" class="about-imagesmoke" />
+        <div class="about-insidesmoke-wrap">
+          <img src="./assets/images/insidesmoke.png" alt="" class="about-insidesmoke" />
+          <video class="about-scene-video vid-center" autoplay muted loop playsinline>
+            <source src="./assets/images/p1/p1.mp4" type="video/mp4" />
+          </video>
+        </div>
+      </div>
+
+      <!-- Main point text -->
+      <div class="about-complaint-text what-point-text">
+        <span class="english">To Complain means to express dissatisfaction or grief about something or someone</span>
+        <span class="hindi">शिकायत करने का अर्थ है किसी चीज़ या व्यक्ति के बारे में असंतोष या दुःख व्यक्त करना</span>
+        <span class="gujrati">ફરિયાદ કરવી એટલે કોઈ વસ્તુ અથવા વ્યક્તિ વિશે અસંતોષ અથવા દુઃખ વ્યક્ત કરવું</span>
+      </div>
+
+      <!-- textsmoke with "What is complain?" -->
+      <div class="about-textsmoke-wrap">
+        <img src="./assets/images/textsmoke.png" alt="" class="about-textsmoke" />
+        <div class="about-smoke-label">
+          <span class="english">What is complain?</span>
+          <span class="hindi">शिकायत<br>क्या है?</span>
+          <span class="gujrati">ફરિયાદ<br>શું છે?</span>
+        </div>
+      </div>
+
+      <!-- Ground -->
+      <img src="./assets/images/ground.svg" alt="" class="about-ground" />
+
+    </div>
+
+    <script src="./js/jquery-3.7.1.js"></script>
+    <script src="./js/custom.js"></script>
+  </body>
+</html>
