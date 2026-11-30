@@ -14,7 +14,7 @@ document.addEventListener("DOMContentLoaded", function () {
       var cat = this.dataset.cat;
       var target = catPages[cat];
       if (target && !window.location.pathname.endsWith(target.replace("./", ""))) {
-        window.location.href = target;
+        SiteSound.nav(target, "topic");
       }
     });
   });
@@ -30,6 +30,7 @@ if (!currentLang) {
 
 function val(selectedLang) {
     sessionStorage.setItem("lang", selectedLang);
+    document.body.setAttribute("data-lang", selectedLang === "Hindi" ? "hi" : selectedLang === "Gujrati" ? "gu" : "en");
 
     let English = document.getElementById("en");
     let Hindi = document.getElementById("hi");
@@ -64,4 +65,13 @@ function val(selectedLang) {
         Gujrati.checked = true;
     }
 
+}
+/* Speech bubbles pop in (scale up) each time the slide changes, instead of just jumping to a new spot */
+function popBubbles() {
+  document.querySelectorAll(".about-dialogue-left, .about-dialogue-right").forEach(function (el) {
+    if (el.style.display === "none" || getComputedStyle(el).display === "none") return;
+    el.classList.remove("pop");
+    void el.offsetWidth; // restart the animation
+    el.classList.add("pop");
+  });
 }

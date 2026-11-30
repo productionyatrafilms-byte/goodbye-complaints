@@ -1,11 +1,7 @@
 /* ── pranam.css ── */
 
-@font-face {
-  font-family: "Lilita One";
-  src: url("../assets/fonts/LilitaOne-Regular.ttf") format("truetype");
-}
-
-html, body {
+html,
+body {
   height: 100%;
   overflow: hidden;
 }
@@ -22,7 +18,7 @@ html, body {
 .pranam-bg {
   position: absolute;
   inset: 0;
-  background: url('../assets/images/frontlayer.png') center / cover no-repeat;
+  background: url("../assets/images/frontlayer.png") center / cover no-repeat;
   z-index: 0;
 }
 
@@ -35,7 +31,10 @@ html, body {
   z-index: 10;
   display: block;
 }
-.pranam-back img { width: 100%; display: block; }
+.pranam-back img {
+  width: 100%;
+  display: block;
+}
 
 /* ── Card wrapper — centred ── */
 .pranam-card-wrap {
@@ -59,17 +58,17 @@ html, body {
 /* ── Pranam text — overlaid at top of card ── */
 .pranam-text {
   position: absolute;
-  top: 16%;
+  top: 0%;
   left: 50%;
   transform: translateX(-50%);
-  font-family: "Lilita One", cursive;
+  font-family: var(--font);
   font-size: 3.5vw;
-  color: #00826A;
+  color: #ffffff;
   white-space: nowrap;
   text-align: center;
   pointer-events: none;
   z-index: 2;
-  -webkit-text-stroke: 0.08vw rgba(0,0,0,0.2);
+  -webkit-text-stroke: 0.08vw rgba(0, 0, 0, 0.2);
 }
 
 /* ── Home button — inside card, bottom ── */
@@ -82,4 +81,108 @@ html, body {
   z-index: 10;
   display: block;
 }
-.pranam-home img { width: 100%; display: block; }
+.pranam-home img {
+  width: 100%;
+  display: block;
+}
+
+/* ── White circle (hides the printed figures) + the video ── */
+.pranam-disc {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 76%;
+  aspect-ratio: 1;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: #fff;
+  box-sizing: border-box;
+  border: 0.7vw solid #00826a;
+  z-index: 1;
+}
+
+.pranam-video {
+  position: absolute;
+  left: 50%;
+  top: 52.5%;
+  width: 51%;
+  height: auto;
+  aspect-ratio: 415 / 464;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  border-radius: 3vw;
+  background: #fff;
+  z-index: 1;
+  -webkit-mask-image:
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0, 0, 0, 0.8) 2%,
+      rgba(0, 0, 0, 0.95) 4%,
+      #000 6%,
+      #000 80%,
+      rgba(0, 0, 0, 0.6) 90%,
+      rgba(0, 0, 0, 0.2) 95%,
+      transparent 98%
+    ),
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.8) 2%,
+      rgba(0, 0, 0, 0.95) 4%,
+      #000 6%,
+      #000 90%,
+      rgba(0, 0, 0, 0.95) 96%,
+      rgba(0, 0, 0, 0.8) 98%,
+      transparent 100%
+    );
+  -webkit-mask-composite: source-in;
+  mask-image:
+    linear-gradient(
+      to bottom,
+      transparent 0%,
+      rgba(0, 0, 0, 0.8) 2%,
+      rgba(0, 0, 0, 0.95) 4%,
+      #000 6%,
+      #000 80%,
+      rgba(0, 0, 0, 0.6) 90%,
+      rgba(0, 0, 0, 0.2) 95%,
+      transparent 98%
+    ),
+    linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.8) 2%,
+      rgba(0, 0, 0, 0.95) 4%,
+      #000 6%,
+      #000 90%,
+      rgba(0, 0, 0, 0.95) 96%,
+      rgba(0, 0, 0, 0.8) 98%,
+      transparent 100%
+    );
+  mask-composite: intersect;
+}
+
+/* ── Label on the Home button (the picture only has the house icon) ── */
+.pranam-home {
+  line-height: 0;
+}
+
+.pranam-home-label {
+  position: absolute;
+  left: 60%;
+  top: 52%;
+  transform: translate(-50%, -50%);
+  font-family: var(--font);
+  font-size: 2.6vw;
+  line-height: 2.6vw;
+  color: #fff;
+  white-space: nowrap;
+  text-align: center;
+  pointer-events: none;
+}
+
+.pranam-home-label .hindi,
+.pranam-home-label .gujrati {
+  font-weight: 700;
+}

@@ -24,6 +24,13 @@ body {
   background: var(--pink-base);
 }
 
+/* centre the 16:9 scene vertically when the window is taller than 16:9 */
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
 .main-container {
   position: relative;
   width: 100vw;
@@ -118,10 +125,9 @@ body {
   padding: 0.5vw 1vw;
 }
 .goodbye-text {
-  font-family: "Lemon", serif;
+  font-family: var(--font);
   font-size: clamp(1.2rem, 3.75vw, 5rem);
   color: #fe1616;
-  text-shadow: 0 0.37vw 0 rgba(0, 0, 0, 0.79);
   letter-spacing: -0.225vw;
   text-align: center;
   white-space: nowrap;
@@ -132,10 +138,9 @@ body {
   left: 29.95vw;
   top: 8.43%;
   width: 7.08vw;
-  font-family: "Lemon", serif;
+  font-family: var(--font);
   font-size: clamp(1rem, 3.33vw, 4.5rem);
   color: white;
-  text-shadow: 0 0.37vw 0 rgba(0, 0, 0, 0.6);
   text-align: center;
   white-space: nowrap;
   line-height: normal;
@@ -146,10 +151,9 @@ body {
   left: 63.65vw;
   top: 8.06%;
   width: 4.17vw;
-  font-family: "Lemon", serif;
+  font-family: var(--font);
   font-size: clamp(1rem, 3.33vw, 4.5rem);
   color: white;
-  text-shadow: 0 0.37vw 0 rgba(0, 0, 0, 0.6);
   text-align: center;
   white-space: nowrap;
   line-height: normal;
@@ -171,10 +175,9 @@ body {
   padding: 0.5vw 1vw;
 }
 .complaints-text {
-  font-family: "Lemon", serif;
+  font-family: var(--font);
   font-size: clamp(1.2rem, 3.85vw, 5rem);
   color: #ff0990;
-  text-shadow: 0 0.37vw 0 rgba(0, 0, 0, 0.88);
   letter-spacing: -0.23vw;
   text-align: center;
   white-space: nowrap;
@@ -217,11 +220,11 @@ body {
 .title-text {
   position: relative;
   z-index: 2;
-  font-family: "Lemon", serif;
-  font-size: clamp(1.2rem, 3.75vw, 5rem);
+  font-family: var(--font);
+  font-size: clamp(1.2rem, 3vw, 4rem);
   color: #ffe311;
   text-shadow: 0 0.21vw 0 rgba(0, 0, 0, 0.86);
-  letter-spacing: -0.225vw;
+  letter-spacing: -0.15vw;
   white-space: nowrap;
   line-height: normal;
   text-align: center;
@@ -250,11 +253,12 @@ body {
 
 /* ── Front Layer (slides up from bottom, z below bus) ── */
 .front-layer {
-  position: absolute;
+  /* full-window background (like the slide pages): fills the whole viewport, not only the 16:9 scene */
+  position: fixed;
   top: 0;
   left: 0;
-  width: 100%;
-  height: min(56.25vw, 100vh);
+  width: 100vw;
+  height: 100vh;
   z-index: 5;
   transform: translateY(100%);
   transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
@@ -268,7 +272,7 @@ body {
 .frontlayer-img {
   width: 100%;
   height: 100%;
-  object-fit: fill;
+  object-fit: cover;
   display: block;
 }
 
@@ -356,16 +360,17 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 0.4vw 0.9vw;
   z-index: 3;
 }
 
 .win-label {
-  font-family: "Lilita One", sans-serif;
-  font-size: clamp(0.5rem, 1.1vw, 1.3rem);
+  font-family: var(--font);
+  font-size: clamp(0.5rem, 1vw, 1.2rem);
   color: #191919;
   text-align: center;
-  line-height: 1.2;
-  padding: 0 0.2vw;
+  line-height: 1.15;
+  padding: 0;
 }
 
 /* Smoke (decorative behind bus) */
@@ -482,7 +487,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: "Lilita One", cursive;
+  font-family: var(--font);
   font-size: clamp(0.5rem, 1.35vw, 1.5rem);
   color: #191919;
   text-align: center;
@@ -661,7 +666,7 @@ body {
 }
 
 .enter-btn span {
-  font-family: "Baloo 2", cursive;
+  font-family: var(--font);
   font-size: clamp(0.8rem, 1.88vw, 2.5rem);
   color: white;
   line-height: normal;
@@ -669,18 +674,6 @@ body {
 }
 
 /* ── Font faces ── */
-@font-face {
-  font-family: "Lemon";
-  src: url("../assets/fonts/Lemon-Regular.ttf") format("truetype");
-  font-weight: normal;
-}
-
-@font-face {
-  font-family: "Lilita One";
-  src: url("../assets/fonts/LilitaOne-Regular.ttf") format("truetype");
-  font-weight: normal;
-}
-
 /* ── Floating keyframes ── */
 @keyframes floatY {
   0%,
@@ -786,7 +779,7 @@ body {
   left: 50%;
   transform: translateX(-50%);
   width: 72%;
-  font-family: "Lilita One", cursive;
+  font-family: var(--font);
   font-size: clamp(0.5rem, 1.3vw, 1.3vw);
   color: #3c3c3c;
   text-align: center;

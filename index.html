@@ -43,7 +43,7 @@
     </div>
 
     <!-- Home Button -->
-    <a href="./home.html" class="home-btn left-corners">
+    <a href="./index.html" class="home-btn left-corners">
       <img src="./assets/images/backbtn.png" alt="back" />
     </a>
 
@@ -242,6 +242,7 @@
 
     <script src="./js/jquery-3.7.1.js"></script>
     <script src="./js/custom.js"></script>
+    <script src="./js/sound.js"></script>
     <script>
       const enterBtn = document.getElementById("enterBtn");
       const frontLayer = document.getElementById("frontLayer");
@@ -319,13 +320,6 @@
             var langKey = langMap[sessionStorage.getItem("lang")] || "en";
             var entry = windowLabels[hrefKey];
             label.innerHTML = entry ? (entry[langKey] || entry.en) : "";
-            if (langKey === "hi" || langKey === "gu") {
-              label.style.fontFamily = "system-ui, sans-serif";
-              label.style.fontWeight = "bold";
-            } else {
-              label.style.fontFamily = "";
-              label.style.fontWeight = "";
-            }
             overlay.classList.add("visible");
 
             // 4. Navigate after showing overlay for 2s

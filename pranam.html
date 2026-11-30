@@ -7,7 +7,7 @@
     <link rel="stylesheet" href="./css/style.css" />
     <link rel="stylesheet" href="./css/pranam.css" />
   </head>
-  <body id="body">
+  <body id="body" data-load-sound="pranam">
     <!-- Language Selector -->
     <div id="langSelect">
       <div id="language">
@@ -57,15 +57,36 @@
           alt="Pranam"
           class="pranam-img"
         />
-        <p class="pranam-text">Pranam</p>
+        <!-- white circle covers the figures printed on the card; the video plays on top of it -->
+        <div class="pranam-disc"></div>
+        <video
+          class="pranam-video"
+          src="./assets/videos/pranam.mp4"
+          preload="auto"
+          autoplay
+          muted
+          loop
+          playsinline
+        ></video>
+        <p class="pranam-text">
+          <span class="english">Pranam</span
+          ><span class="hindi">प्रणाम</span
+          ><span class="gujrati">પ્રણામ</span>
+        </p>
         <!-- Home button — inside the card at bottom -->
         <a href="./index.html" class="pranam-home">
           <img src="./assets/images/home-btn-1.png" alt="Home" />
+          <span class="pranam-home-label"
+            ><span class="english">Home</span
+            ><span class="hindi">होम</span
+            ><span class="gujrati">હોમ</span></span
+          >
         </a>
       </div>
     </div>
 
     <script src="./js/jquery-3.7.1.js"></script>
     <script src="./js/custom.js"></script>
+    <script src="./js/sound.js"></script>
   </body>
 </html>

@@ -2,18 +2,12 @@
 
 /* Slide point text — Figma exact: Lilita One, 70px = 3.65vw, leading 1.097, max 3 lines */
 .what-point-text {
-  font-family: "Lilita One", cursive;
+  font-family: var(--font);
   font-size: 3.65vw;
   line-height: 1.097;
   color: #ff0762;
   -webkit-text-stroke: 0.15vw white;
   paint-order: stroke fill;
-}
-
-/* ── instead.html: keep next button visible on last slide ── */
-#insNext.swiper-button-disabled {
-  opacity: 1 !important;
-  pointer-events: auto !important;
 }
 
 /* ── Inverse all bubbles (why.html) ── */

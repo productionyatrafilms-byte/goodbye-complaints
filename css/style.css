@@ -1,3 +1,47 @@
+/* Fonts (local): Baloo for English, ITF Devanagari for Hindi, Noto Sans Gujarati for Gujarati.
+   Everything is bold. The language buttons always use Baloo.
+   The font follows data-lang on <body> (set by val() in js/custom.js). */
+@font-face {
+  font-family: "Baloo";
+  src: url("../assets/fonts/Baloo2-Regular.ttf") format("truetype");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ITFDevanagari";
+  src: url("../assets/fonts/ITFDevanagari.ttc") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "NotoSansGujarati";
+  src: url("../assets/fonts/NotoSansGujarati-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --font: "Baloo", sans-serif;
+}
+
+body[data-lang="hi"] {
+  --font: "ITFDevanagari", "Baloo", sans-serif;
+}
+
+body[data-lang="gu"] {
+  --font: "NotoSansGujarati", "Baloo", sans-serif;
+}
+
+body,
+body * {
+  font-weight: 700 !important;
+}
+
 
 * {
     margin: 0;
@@ -12,7 +56,7 @@ html {
 body {
     margin: 0;
     position: relative;
-    font-family: Poppins;
+    font-family: var(--font);
     min-height: 100%;
     overflow: hidden auto;
 }
@@ -62,7 +106,7 @@ body {
     border: 0.2vw solid #D60250;
     border-radius: 50%;
     font-size: 1.1vw;
-    font-family: "Hindi";
+    font-family: "Baloo", sans-serif;
     font-weight: bold;
     color: #D60250;
     background: transparent;
@@ -75,9 +119,3 @@ body {
     border-color: #D60250;
 }
 
-/* Hindi & Gujarati — use system default bold so native scripts render correctly */
-.hindi,
-.gujrati {
-    font-family: system-ui, sans-serif !important;
-    font-weight: bold !important;
-}

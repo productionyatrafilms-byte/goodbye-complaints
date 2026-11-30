@@ -1,19 +1,5 @@
 /* ── about.css ── */
 
-@font-face {
-  font-family: "Jua";
-  src: url("../assets/fonts/Jua-Regular.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: "Lilita One";
-  src: url("../assets/fonts/LilitaOne-Regular.ttf") format("truetype");
-  font-weight: normal;
-  font-style: normal;
-}
-
 /* Language spans – controlled by custom.js */
 .hindi,
 .gujrati {
@@ -33,6 +19,17 @@ body {
   width: 100vw;
   height: 100vh;
   overflow: hidden;
+}
+
+/* The artwork is a 16:9 design sized in vw. On a taller window (tablet, phone) it used to sit at the top
+   with empty space below. Now it is centred vertically: everything except the background and the
+   ground moves down by half of the spare height. On a 16:9 window the shift is 0. */
+.about-canvas {
+  --content-shift: max(0vw, calc((100vh - 56.25vw) / 2));
+}
+
+.about-canvas > :not(.about-bg):not(.about-ground) {
+  translate: 0 var(--content-shift);
 }
 
 /* ── Background: frontlayer.png fills the canvas ── */
@@ -101,13 +98,13 @@ a.about-home-btn {
 .about-title-text {
   position: relative;
   z-index: 1;
-  font-family: "Lemon", serif;
-  font-size: clamp(1rem, 3.75vw, 3.75vw);
+  font-family: var(--font);
+  font-size: clamp(1rem, 3vw, 3vw);
   color: #ffe311;
   text-align: center;
   white-space: nowrap;
   text-shadow: 0 0.21vw 0 rgba(0, 0, 0, 0.86);
-  letter-spacing: -0.225vw;
+  letter-spacing: -0.15vw;
   line-height: 1;
 }
 
@@ -124,7 +121,7 @@ a.about-home-btn {
 
 .about-cat-btn {
   position: relative;
-  width: 3.49vw;   /* red square */
+  width: 3.49vw; /* red square */
   height: 3.49vw;
   cursor: pointer;
   display: flex;
@@ -149,7 +146,7 @@ a.about-home-btn {
   transition: box-shadow 0.2s;
 }
 .about-cat-num {
-  font-family: "Jua", sans-serif;
+  font-family: var(--font);
   font-size: 2.5vw;
   color: white;
   line-height: 1;
@@ -158,7 +155,7 @@ a.about-home-btn {
 /* Expanding strip — slides out to the right on hover */
 .about-cat-label {
   position: absolute;
-  left: 3.2vw;          /* flush against the right edge of the square */
+  left: 3.2vw; /* flush against the right edge of the square */
   top: 50%;
   transform: translateY(-50%);
   height: 100%;
@@ -190,7 +187,7 @@ a.about-home-btn {
 .about-cat-label span {
   position: relative;
   z-index: 1;
-  font-family: "Jua", sans-serif;
+  font-family: var(--font);
   font-size: 1.25vw;
   font-weight: 900;
   color: #3c3c3c;
@@ -205,7 +202,9 @@ a.about-home-btn {
 }
 
 .about-cat-btn.active .about-cat-face {
-  box-shadow: 0.26vw 0.05vw 0 0 rgba(0, 0, 0, 0.68), 0 0 0 0.15vw #fff;
+  box-shadow:
+    0.26vw 0.05vw 0 0 rgba(0, 0, 0, 0.68),
+    0 0 0 0.15vw #fff;
 }
 
 /* ── Swiper ── */
@@ -251,7 +250,7 @@ a.about-home-btn {
   left: 50%;
   transform: translateX(-50%);
   width: 70%;
-  font-family: "Lilita One", cursive;
+  font-family: var(--font);
   font-size: 1.6vw;
   color: #3c3c3c;
   text-align: center;
@@ -271,7 +270,6 @@ a.about-home-btn {
   pointer-events: none;
 }
 
-
 /* ── Scene wrapper — positions imagesmoke cloud + video together ── */
 .about-scene {
   position: absolute;
@@ -282,7 +280,7 @@ a.about-home-btn {
   z-index: 6;
 }
 
-/* imagesmoke.png — outer cloud frame (922x730) */
+/* imagesmoke.svg — outer cloud frame (922x730) */
 .about-imagesmoke {
   display: block;
   width: 100%;
@@ -301,17 +299,10 @@ a.about-home-btn {
   height: 95.34%;
   z-index: 2;
   overflow: hidden;
-  -webkit-mask-image: url("../assets/images/insidesmoke.png");
-  mask-image: url("../assets/images/insidesmoke.png");
-  -webkit-mask-size: 100% 100%;
-  mask-size: 100% 100%;
-  -webkit-mask-repeat: no-repeat;
-  mask-repeat: no-repeat;
-  -webkit-mask-position: center;
-  mask-position: center;
+  clip-path: url(#insideSmokeClip); /* inline SVG in each page: image masks are blocked on file:// */
 }
 
-/* insidesmoke.png — visual reference layer (behind video) */
+/* insidesmoke.svg — visual reference layer (behind video) */
 .about-insidesmoke {
   display: block;
   width: 100%;
@@ -364,7 +355,7 @@ a.about-home-btn {
   transform: translateY(-50%);
   top: 17.99vw; /* ~345/1920 */
   width: 44vw;
-  font-family: "Jua", sans-serif;
+  font-family: var(--font);
   font-size: 3.65vw; /* 70/1920 */
   color: #ff0762;
   line-height: 1.097;
@@ -393,7 +384,7 @@ a.about-home-btn {
 .about-dialogue-text-r {
   position: relative;
   z-index: 1;
-  font-family: "Jua", sans-serif;
+  font-family: var(--font);
   font-size: 1.2vw;
   color: black;
   text-align: center;
@@ -428,7 +419,7 @@ a.about-home-btn {
 .about-dialogue-text-l {
   position: relative;
   z-index: 1;
-  font-family: "Jua", sans-serif;
+  font-family: var(--font);
   font-size: 1.46vw;
   color: black;
   text-align: center;
@@ -440,7 +431,7 @@ a.about-home-btn {
 /* ── Navigation buttons ── */
 .about-nav-btn {
   position: absolute;
-  top: 50%;
+  top: 28.125vw; /* centre line of the 16:9 design, in vw so it never drifts with the window height */
   transform: translateY(-50%);
   width: 3.7vw; /* 71/1920 */
   height: 3.7vw;
@@ -476,7 +467,7 @@ a.about-home-btn {
 .about-pagination {
   position: absolute;
   left: 60.63vw;
-  bottom: 6.46vw;
+  top: 48.6vw;
   display: flex;
   align-items: center;
   gap: 1vw;
@@ -513,4 +504,76 @@ a.about-home-btn {
   width: 113.89vw;
   z-index: 4;
   pointer-events: none;
+}
+
+/* ── Pranam arrow (arowAsset.png with "Pranam" on it): last slide of "Instead", in place of the next arrow ── */
+.about-pranam {
+  position: absolute;
+  left: 88.4vw;
+  top: 40vw;
+  width: 9.2vw;
+  line-height: 0;
+  z-index: 30;
+  display: block;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-50%) translateX(-1.5vw);
+  transition:
+    opacity 0.5s ease,
+    transform 0.5s ease;
+}
+
+.about-pranam.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(-50%) translateX(0);
+  animation: aboutPranamNudge 1.4s ease-in-out 0.6s infinite;
+}
+
+.about-pranam:hover {
+  filter: brightness(1.1);
+}
+
+.about-pranam-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.about-pranam-text {
+  position: absolute;
+  left: 46%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.8vw;
+  line-height: 1.8vw;
+  color: #fff;
+  white-space: nowrap;
+  pointer-events: none;
+}
+
+.about-pranam-text .hindi,
+.about-pranam-text .gujrati {
+  font-size: 1.6vw;
+}
+
+@keyframes aboutPranamNudge {
+  0%,
+  100% {
+    transform: translateY(-50%) translateX(0);
+  }
+
+  50% {
+    transform: translateY(-50%) translateX(0.6vw);
+  }
+}
+
+/* ── Speech bubble pop (added by popBubbles() in js/custom.js on each slide change) ── */
+.about-dialogue-left.pop,
+.about-dialogue-right.pop {
+  animation: bubble-pop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+@keyframes bubble-pop {
+  0% { scale: 0; opacity: 0; }
+  100% { scale: 1; opacity: 1; }
 }
