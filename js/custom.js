@@ -75,3 +75,4 @@ function popBubbles() {
     el.classList.add("pop");
   });
 }
+

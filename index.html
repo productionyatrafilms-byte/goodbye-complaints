@@ -9,58 +9,59 @@
   </head>
 
   <body id="body">
-    <!-- Language Selector -->
-    <div id="langSelect">
-      <div id="language">
-        <label
-          ><input
-            type="radio"
-            onclick="val('English')"
-            name="lang"
-            id="en"
-            value="English"
-          /><span>E</span></label
-        >
-        <label
-          ><input
-            type="radio"
-            onclick="val('Hindi')"
-            name="lang"
-            id="hi"
-            value="Hindi"
-          /><span>H</span></label
-        >
-        <label
-          ><input
-            type="radio"
-            onclick="val('Gujrati')"
-            name="lang"
-            id="gu"
-            value="Gujrati"
-          /><span>G</span></label
-        >
-      </div>
-    </div>
-
-    <!-- Home Button -->
-    <a href="./index.html" class="home-btn left-corners">
-      <img src="./assets/images/backbtn.png" alt="back" />
-    </a>
-
     <!-- Main Container -->
     <div class="main-container">
+      <!-- Scene wrapper: holds the whole 16:9 scene at its true size and
+           shifts it down to the bottom when the window is taller/shorter
+           than 16:9 (same technique as .about-canvas's --content-shift).
+           front-layer is kept OUTSIDE it since it's position:fixed and
+           covers the real viewport, not the scene. -->
+      <div class="scene-wrapper">
+      <!-- Language Selector -->
+      <div id="langSelect">
+        <div id="language">
+          <label
+            ><input
+              type="radio"
+              onclick="val('English')"
+              name="lang"
+              id="en"
+              value="English"
+            /><span>E</span></label
+          >
+          <label
+            ><input
+              type="radio"
+              onclick="val('Hindi')"
+              name="lang"
+              id="hi"
+              value="Hindi"
+            /><span>H</span></label
+          >
+          <label
+            ><input
+              type="radio"
+              onclick="val('Gujrati')"
+              name="lang"
+              id="gu"
+              value="Gujrati"
+            /><span>G</span></label
+          >
+        </div>
+      </div>
+
+      <!-- Home Button -->
+      <a href="./index.html" class="home-btn left-corners">
+        <img src="./assets/images/backbtn.png" alt="back" />
+      </a>
+
+      <!-- Clouds framing the scene itself (inside the container; bottom only — matches the Figma frame) -->
+      <img src="./assets/images/bottomclouds.png" alt="" class="scene-clouds-bottom" />
+
       <!-- Landing page background video -->
       <video class="landing-bg" autoplay muted loop playsinline>
         <source src="./assets/images/boyandgirl.mp4" type="video/mp4" />
       </video>
-
-      <!-- Clouds (initial frame only, hidden on Enter) -->
-      <img
-        src="./assets/images/clouds.png"
-        alt=""
-        class="clouds-layer"
-        id="cloudsLayer"
-      />
 
       <!-- ── FRAME 1: Word blocks (initial state) ── -->
       <div class="goodbye-block" id="goodbyeBlock">
@@ -126,15 +127,6 @@
         </div>
       </div>
 
-      <!-- ── Front layer (slides up from bottom on Enter) ── -->
-      <div class="front-layer" id="frontLayer">
-        <img
-          src="./assets/images/frontlayer.png"
-          alt=""
-          class="frontlayer-img"
-        />
-      </div>
-
       <!-- ── Bus scene (drives in from right on Enter) ── -->
       <div class="bus-scene" id="busScene" style="transform: translateX(110vw)">
         <!-- Smoke (behind bus) -->
@@ -147,11 +139,6 @@
         <div class="smok smok-mid2">
           <img src="./assets/images/smok-3.svg" alt="" />
         </div>
-
-        <!-- Shadow under bus -->
-        <!-- <div class="bus-shadow">
-          <img src="./assets/images/ellipse-shadow.svg" alt="" />
-        </div> -->
 
         <!-- Bus body with windows overlaid inside (% of bus image) -->
         <div class="bus-body">
@@ -237,6 +224,17 @@
         <div class="exhaust-block"></div>
       </div>
       <!-- /bus-scene -->
+      </div>
+      <!-- /scene-wrapper -->
+
+      <!-- ── Front layer (slides up from bottom on Enter) ── -->
+      <div class="front-layer" id="frontLayer">
+        <img
+          src="./assets/images/frontlayer.png"
+          alt=""
+          class="frontlayer-img"
+        />
+      </div>
     </div>
     <!-- /main-container -->
 
@@ -248,7 +246,6 @@
       const frontLayer = document.getElementById("frontLayer");
       const busScene = document.getElementById("busScene");
       const homeBtn = document.querySelector(".home-btn");
-      const cloudsLayer = document.getElementById("cloudsLayer");
       const titleBar = document.getElementById("titleBar");
       const wordBlocks = [
         "goodbyeBlock",
@@ -259,7 +256,6 @@
 
       enterBtn.addEventListener("click", function () {
         homeBtn.classList.add("visible");
-        cloudsLayer.style.opacity = "0";
         // hide word blocks, show title bar
         wordBlocks.forEach((el) => {
           el.style.opacity = "0";

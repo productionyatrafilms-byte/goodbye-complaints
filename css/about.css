@@ -6,33 +6,36 @@
   display: none;
 }
 
-/* Lock scrolling for about page */
+/* Allow the page to scroll (like who-shouldbe-friend's base template) instead of
+   clipping content when the window is shorter than the 16:9 design needs */
 html,
 body {
   height: 100%;
-  overflow: hidden;
+  overflow: hidden auto;
+  /* Same image as .about-bg, so if content ever makes the page taller than
+     .about-canvas, the gap below it still shows the pattern, not white. */
+  background: #ff5784 url("../assets/images/background.png") center / cover no-repeat;
 }
 
 /* ── Canvas ── */
 .about-canvas {
   position: relative;
   width: 100vw;
-  height: 100vh;
-  overflow: hidden;
+  min-height: max(100vh, 56.25vw); /* never shorter than the 16:9 content it holds */
 }
 
 /* The artwork is a 16:9 design sized in vw. On a taller window (tablet, phone) it used to sit at the top
-   with empty space below. Now it is centred vertically: everything except the background and the
-   ground moves down by half of the spare height. On a 16:9 window the shift is 0. */
+   with empty space below. Now it is anchored to the bottom: everything except the background
+   moves down by the full spare height. On a 16:9 window the shift is 0. */
 .about-canvas {
-  --content-shift: max(0vw, calc((100vh - 56.25vw) / 2));
+  --content-shift: max(0vw, calc(100vh - 56.25vw));
 }
 
-.about-canvas > :not(.about-bg):not(.about-ground) {
+.about-canvas > :not(.about-bg) {
   translate: 0 var(--content-shift);
 }
 
-/* ── Background: frontlayer.png fills the canvas ── */
+/* ── Background: plain pattern fills the canvas, clouds are a separate layer ── */
 .about-bg {
   position: absolute;
   inset: 0;
@@ -43,7 +46,7 @@ body {
   content: "";
   position: absolute;
   inset: 0;
-  background: url("../assets/images/frontlayer.png") center / cover no-repeat;
+  background: url("../assets/images/background.png") center / cover no-repeat;
   z-index: 1;
 }
 
@@ -52,9 +55,31 @@ body {
   display: none;
 }
 
+/* ── Cloud layer: separate from the background so it moves with the content
+   (via --content-shift) instead of being baked into a cover-cropped image ── */
+.about-clouds-top {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: auto;
+  z-index: 1;
+  pointer-events: none;
+}
+.about-clouds-bottom {
+  position: absolute;
+  top: 56.25vw; /* bottom edge of the 16:9 design frame */
+  left: 0;
+  width: 100%;
+  height: auto;
+  transform: translateY(-100%);
+  z-index: 1;
+  pointer-events: none;
+}
+
 /* ── Home button ── */
 .about-home-btn {
-  position: fixed;
+  position: absolute;
   left: 3.23vw; /* 62/1920 */
   top: 3.43vw; /* 37/1080*100vh ~ use vw for consistency */
   width: 4.17vw; /* 80/1920 */
@@ -99,7 +124,7 @@ a.about-home-btn {
   position: relative;
   z-index: 1;
   font-family: var(--font);
-  font-size: clamp(1rem, 3vw, 3vw);
+  font-size: 3vw;
   color: #ffe311;
   text-align: center;
   white-space: nowrap;
@@ -174,7 +199,7 @@ a.about-home-btn {
   position: absolute;
   left: -0.4vw;
   top: 0;
-  width: 15vw;
+  width: 21vw;
   height: 100%;
   background: #fbedc8;
   border: 0.1vw solid #c8a96e;
@@ -198,7 +223,7 @@ a.about-home-btn {
 
 /* Expand on hover only */
 .about-cat-btn:hover .about-cat-label {
-  width: 15vw;
+  width: 21vw;
 }
 
 .about-cat-btn.active .about-cat-face {
@@ -232,9 +257,9 @@ a.about-home-btn {
 .about-textsmoke-wrap {
   position: absolute;
   left: 26vw;
-  top: 30vw;
+  top: 35vw;
   width: 18vw;
-  z-index: 6;
+  z-index: 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -246,9 +271,9 @@ a.about-home-btn {
 }
 .about-smoke-label {
   position: absolute;
-  top: 20%;
+  top: 36%; /* textsmoke.png's puffy body sits in the upper half; the rest is the paper-scroll tail */
   left: 50%;
-  transform: translateX(-50%);
+  transform: translate(-50%, -50%);
   width: 70%;
   font-family: var(--font);
   font-size: 1.6vw;
@@ -270,51 +295,46 @@ a.about-home-btn {
   pointer-events: none;
 }
 
-/* ── Scene wrapper — positions imagesmoke cloud + video together ── */
+/* ── Scene wrapper — rectangular video container (replaces cloud), single frame, all corners rounded ── */
 .about-scene {
   position: absolute;
   left: 70vw;
   top: 26vw;
-  width: 40vw;
+  width: 44vw;
+  height: 31.67vw; /* the old 40vw width at 922:730, kept so only the width grows */
   transform: translate(-50%, -50%);
   z-index: 6;
-}
-
-/* imagesmoke.svg — outer cloud frame (922x730) */
-.about-imagesmoke {
-  display: block;
-  width: 100%;
-  height: auto;
-  position: relative;
-  z-index: 1;
-  pointer-events: none;
-}
-
-/* insidesmoke wrapper — mask applied HERE so the sliding video is clipped inside the cloud */
-.about-insidesmoke-wrap {
-  position: absolute;
-  top: 2.33%;
-  left: 1.57%;
-  width: 96.86%;
-  height: 95.34%;
-  z-index: 2;
   overflow: hidden;
-  clip-path: url(#insideSmokeClip); /* inline SVG in each page: image masks are blocked on file:// */
+  border-radius: 1.8vw;
+  border: 0.35vw solid #f7f2e7;
+  background: #fff;
 }
 
-/* insidesmoke.svg — visual reference layer (behind video) */
-.about-insidesmoke {
-  display: block;
-  width: 100%;
-  height: 100%;
+/* Diagonal ribbon/flag triangle tucked under the picture's bottom-left corner
+   (Figma reference: a folded white wedge connecting the frame toward the speech bubble).
+   A sibling of .about-scene (so the frame's overflow:hidden doesn't clip it), positioned
+   with the same vw math as .about-scene so it lines up with its bottom-left corner.
+   Rotated 45deg, pivoting on the corner that touches the container, kept behind it (lower z-index). */
+.about-scene-tail {
   position: absolute;
-  top: 0;
-  left: 0;
+  left: 47.2vw; /* follows the container bottom-left corner (container is 44vw wide, centred at 70vw) */
+  top: 40.835vw;
+  width: 5vw;
+  height: 9.818vw;
+  transform: rotate(45deg);
+  transform-origin: top right;
+  z-index: 3;
   pointer-events: none;
-  z-index: 1;
+}
+.about-scene-tail::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  clip-path: polygon(100% 0%, 0% 0%, 65% 100%);
 }
 
-/* Two videos slide simultaneously inside the masked wrapper */
+/* Two videos slide simultaneously inside the rectangular container */
 .about-scene-video {
   position: absolute;
   top: 0;
@@ -354,7 +374,7 @@ a.about-home-btn {
   top: 50%;
   transform: translateY(-50%);
   top: 17.99vw; /* ~345/1920 */
-  width: 44vw;
+  width: 38vw; /* right edge 45.3vw: stays clear of the video container, which starts at 48vw */
   font-family: var(--font);
   font-size: 3.65vw; /* 70/1920 */
   color: #ff0762;
@@ -496,16 +516,6 @@ a.about-home-btn {
   transform: scale(1.1);
 }
 
-/* ── Ground SVG ── */
-.about-ground {
-  position: absolute;
-  left: -9.11vw;
-  bottom: -22.31vw;
-  width: 113.89vw;
-  z-index: 4;
-  pointer-events: none;
-}
-
 /* ── Pranam arrow (arowAsset.png with "Pranam" on it): last slide of "Instead", in place of the next arrow ── */
 .about-pranam {
   position: absolute;
@@ -577,3 +587,4 @@ a.about-home-btn {
   0% { scale: 0; opacity: 0; }
   100% { scale: 1; opacity: 1; }
 }
+

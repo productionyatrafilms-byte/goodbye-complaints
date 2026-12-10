@@ -30,9 +30,9 @@ For every frame listed below, read ALL of the following from Figma MCP local ser
 
 | Frame   | Node ID       | Figma Link                                                                                           |
 | ------- | ------------- | ---------------------------------------------------------------------------------------------------- |
-| Frame 1 | node-id=q-2   | [https://www.figma.com/design/hy4UdWTGKpC8TiNwXo1D2c/Say-Goodbye-to-Complaints?node-id=1-2&m=dev]    |
-| Frame 6 | node-id=2-155 | [https://www.figma.com/design/hy4UdWTGKpC8TiNwXo1D2c/Say-Goodbye-to-Complaints?node-id=26-375&m=dev] |
-| Frame 7 | node-id=3-155 | [https://www.figma.com/design/hy4UdWTGKpC8TiNwXo1D2c/Say-Goodbye-to-Complaints?node-id=26-375&m=dev] |
+| Frame 1 | node-id=q-2   | [https://www.figma.com/design/hy4UdWTGKpC8TiNwXo1D2c/Say-Goodbye-to-Complaints?node-id=348-3388&m=dev]    |
+| Frame 6 | node-id=2-155 | [https://www.figma.com/design/hy4UdWTGKpC8TiNwXo1D2c/Say-Goodbye-to-Complaints?node-id=348-3408&m=dev] |
+| Frame 7 | node-id=3-155 | [https://www.figma.com/design/hy4UdWTGKpC8TiNwXo1D2c/Say-Goodbye-to-Complaints?node-id=348-3470&m=dev] |
 
 ## [about].html
 
