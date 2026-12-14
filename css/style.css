@@ -4,7 +4,7 @@
 @font-face {
   font-family: "Baloo";
   src: url("../assets/fonts/Baloo2-Regular.ttf") format("truetype");
-  font-weight: 400 800;
+  font-weight: 400; /* only the Regular file is bundled, so bold text is synthesised from it */
   font-style: normal;
   font-display: swap;
 }
