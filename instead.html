@@ -10,50 +10,56 @@
     <link rel="stylesheet" href="./css/what.css" />
   </head>
   <body id="body">
-
-
     <div class="about-canvas">
-    <!-- Language Selector -->
-    <div id="langSelect">
-      <div id="language">
-        <label
-          ><input
-            type="radio"
-            onclick="val('English')"
-            name="lang"
-            id="en"
-            value="English"
-          /><span>E</span></label
-        >
-        <label
-          ><input
-            type="radio"
-            onclick="val('Hindi')"
-            name="lang"
-            id="hi"
-            value="Hindi"
-          /><span>H</span></label
-        >
-        <label
-          ><input
-            type="radio"
-            onclick="val('Gujrati')"
-            name="lang"
-            id="gu"
-            value="Gujrati"
-          /><span>G</span></label
-        >
+      <!-- Language Selector -->
+      <div id="langSelect">
+        <div id="language">
+          <label
+            ><input
+              type="radio"
+              onclick="val('English')"
+              name="lang"
+              id="en"
+              value="English"
+            /><span>E</span></label
+          >
+          <label
+            ><input
+              type="radio"
+              onclick="val('Hindi')"
+              name="lang"
+              id="hi"
+              value="Hindi"
+            /><span>H</span></label
+          >
+          <label
+            ><input
+              type="radio"
+              onclick="val('Gujrati')"
+              name="lang"
+              id="gu"
+              value="Gujrati"
+            /><span>G</span></label
+          >
+        </div>
       </div>
-    </div>
 
-    <!-- Home Button -->
-    <a href="./index.html" class="home-btn about-home-btn">
-      <img src="./assets/images/backbtn.png" alt="back" />
-    </a>
+      <!-- Home Button -->
+      <a href="./index.html" class="home-btn about-home-btn">
+        <img src="./assets/images/backbtn.png" alt="back" />
+      </a>
 
       <div class="about-bg"></div>
-      <img src="./assets/images/upperclouds.png" alt="" class="about-clouds-top" />
-      <img src="./assets/images/bottomclouds.png" alt="" class="about-clouds-bottom" />
+      <img
+        src="./assets/images/upperclouds.png"
+        alt=""
+        class="about-clouds-top"
+      />
+      <img
+        src="./assets/images/bottomclouds.png"
+        alt=""
+        class="about-clouds-bottom"
+      />
 
       <!-- Title bar -->
       <div class="about-title-bar">
@@ -245,17 +251,19 @@
 
       <!-- Pranam arrow: replaces the next arrow on the last slide -->
       <a href="./pranam.html" class="about-pranam" id="insPranam">
-        <img src="./assets/images/arowAsset.png" alt="Pranam" class="about-pranam-img" />
+        <img
+          src="./assets/images/arowAsset.png"
+          alt="Pranam"
+          class="about-pranam-img"
+        />
         <span class="about-pranam-text"
-          ><span class="english">Pranam</span
-          ><span class="hindi">प्रणाम</span
+          ><span class="english">Pranam</span><span class="hindi">प्रणाम</span
           ><span class="gujrati">પ્રણામ</span></span
         >
       </a>
 
       <!-- Pagination dots -->
       <div class="about-pagination" id="insPagination"></div>
-
     </div>
 
     <script src="./js/jquery-3.7.1.js"></script>
@@ -271,27 +279,47 @@
 
       var slideData = [
         {
-          left: { en: "Its ok mom, we will go to the park next time", hi: "ठीक है माँ, हम अगली बार पार्क जायेंगे", gu: "ઠીક છે મમ્મી, આપણે પછીથી બાગમાં જાશું" },
-          mirrorBubble: true,
-          leftPos: { left: "63.7vw", top: "10vw" },
+          left: {
+            en: "Its ok mom, we will go to the park next time",
+            hi: "ठीक है माँ, हम अगली बार पार्क जायेंगे",
+            gu: "ઠીક છે મમ્મી, આપણે પછીથી બાગમાં જાશું",
+          },
+          mirrorBubble: false,
+          leftPos: { left: "50vw", top: "10vw" },
         },
         {
-          left: { en: "I did not like\nthe food but I finished it anyway", hi: "खाना मेरा पसंदीदा नहीं था लेकिन मैंने इसे पूरा कर दिया", gu: "મારું ભાવતું ખાવાનું ન હતું છતાં મેં તે પૂરું કર્યું." },
-          mirrorBubble: true,
-          leftPos: { left: "70vw", top: "10vw" },
+          left: {
+            en: "I did not like\nthe food but I \nfinished \nit anyway",
+            hi: "खाना मेरा पसंदीदा \nनहीं था लेकिन मैंने \nइसे पूरा कर दिया",
+            gu: "મારું ભાવતું ખાવાનું \nન હતું છતાં મેં તે પૂરું કર્યું.",
+          },
+          mirrorBubble: false,
+          leftPos: { left: "67vw", top: "15vw" },
         },
         {
-          left: { en: "I have lot of toys", hi: "मेरे पास बहुत सारे खिलौने हैं", gu: "મારી પાસે બહુ બધાં રમકડાં છે" },
+          left: {
+            en: "I have lot of toys",
+            hi: "मेरे पास बहुत सारे खिलौने हैं",
+            gu: "મારી પાસે બહુ બધાં રમકડાં છે",
+          },
           mirrorBubble: false,
           leftPos: { left: "56vw", top: "10vw" },
         },
         {
-          left: { en: "I am grateful for everything I have", hi: "मेरे पास जो कुछ भी है उसके लिए मैं आभारी हूं", gu: "મારી પાસે જે કાંઈ પણ છે એની માટે હું આભારી છું" },
+          left: {
+            en: "I am grateful for everything I have",
+            hi: "मेरे पास जो कुछ भी है उसके लिए मैं आभारी हूं",
+            gu: "મારી પાસે જે કાંઈ પણ છે એની માટે હું આભારી છું",
+          },
           mirrorBubble: true,
           leftPos: { left: "65vw", top: "16.3vw" },
         },
         {
-          left: { en: "Thank you for always helping me", hi: "हमेशा मेरी मदद करने के लिए धन्यवाद", gu: "હંમેશા મારી સહાય કરવા માટે આભાર" },
+          left: {
+            en: "Thank you for always helping me",
+            hi: "हमेशा मेरी मदद करने के लिए धन्यवाद",
+            gu: "હંમેશા મારી સહાય કરવા માટે આભાર",
+          },
           mirrorBubble: true,
           leftPos: { left: "68vw", top: "9vw" },
         },
@@ -362,20 +390,26 @@
       }
 
       function updateDialogue(data) {
-        var langMap = { "English": "en", "Hindi": "hi", "Gujrati": "gu" };
+        var langMap = { English: "en", Hindi: "hi", Gujrati: "gu" };
         var langKey = langMap[sessionStorage.getItem("lang")] || "en";
         var leftEl = document.getElementById("insDialogueLeft");
         leftEl.style.display = "flex";
-        document.getElementById("insLeftText").textContent = typeof data.left === "object" ? (data.left[langKey] || data.left.en) : data.left;
+        document.getElementById("insLeftText").textContent =
+          typeof data.left === "object"
+            ? data.left[langKey] || data.left.en
+            : data.left;
         leftEl.style.left = data.leftPos.left;
         leftEl.style.top = data.leftPos.top;
         leftEl.classList.toggle("bubble-mirrored", data.mirrorBubble === true);
       }
 
       var _origVal = val;
-      val = function(selectedLang) {
+      val = function (selectedLang) {
         _origVal(selectedLang);
-        if (typeof updateDialogue === "function" && typeof swiper !== "undefined") {
+        if (
+          typeof updateDialogue === "function" &&
+          typeof swiper !== "undefined"
+        ) {
           updateDialogue(slideData[swiper.activeIndex]);
         }
       };
@@ -392,7 +426,10 @@
       // Last slide: the next arrow is hidden by Swiper (disabled) and the Pranam arrow shows instead
       var pranamArrow = document.getElementById("insPranam");
       function updatePranamArrow() {
-        pranamArrow.classList.toggle("is-visible", swiper.activeIndex === slideVideos.length - 1);
+        pranamArrow.classList.toggle(
+          "is-visible",
+          swiper.activeIndex === slideVideos.length - 1,
+        );
       }
       updatePranamArrow();
       swiper.on("slideChange", updatePranamArrow);

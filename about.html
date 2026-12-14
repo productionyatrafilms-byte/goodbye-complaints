@@ -9,50 +9,56 @@
     <link rel="stylesheet" href="./css/about.css" />
   </head>
   <body id="body">
-
-
     <div class="about-canvas">
-    <!-- Language Selector -->
-    <div id="langSelect">
-      <div id="language">
-        <label
-          ><input
-            type="radio"
-            onclick="val('English')"
-            name="lang"
-            id="en"
-            value="English"
-          /><span>E</span></label
-        >
-        <label
-          ><input
-            type="radio"
-            onclick="val('Hindi')"
-            name="lang"
-            id="hi"
-            value="Hindi"
-          /><span>H</span></label
-        >
-        <label
-          ><input
-            type="radio"
-            onclick="val('Gujrati')"
-            name="lang"
-            id="gu"
-            value="Gujrati"
-          /><span>G</span></label
-        >
+      <!-- Language Selector -->
+      <div id="langSelect">
+        <div id="language">
+          <label
+            ><input
+              type="radio"
+              onclick="val('English')"
+              name="lang"
+              id="en"
+              value="English"
+            /><span>E</span></label
+          >
+          <label
+            ><input
+              type="radio"
+              onclick="val('Hindi')"
+              name="lang"
+              id="hi"
+              value="Hindi"
+            /><span>H</span></label
+          >
+          <label
+            ><input
+              type="radio"
+              onclick="val('Gujrati')"
+              name="lang"
+              id="gu"
+              value="Gujrati"
+            /><span>G</span></label
+          >
+        </div>
       </div>
-    </div>
 
-    <!-- Home Button -->
-    <a href="./index.html" class="home-btn about-home-btn">
-      <img src="./assets/images/backbtn.png" alt="back" />
-    </a>
+      <!-- Home Button -->
+      <a href="./index.html" class="home-btn about-home-btn">
+        <img src="./assets/images/backbtn.png" alt="back" />
+      </a>
 
       <div class="about-bg"></div>
-      <img src="./assets/images/upperclouds.png" alt="" class="about-clouds-top" />
-      <img src="./assets/images/bottomclouds.png" alt="" class="about-clouds-bottom" />
+      <img
+        src="./assets/images/upperclouds.png"
+        alt=""
+        class="about-clouds-top"
+      />
+      <img
+        src="./assets/images/bottomclouds.png"
+        alt=""
+        class="about-clouds-bottom"
+      />
 
       <!-- STATIC: Title bar -->
       <div class="about-title-bar">
@@ -269,7 +275,6 @@
 
       <!-- STATIC: Pagination dots -->
       <div class="about-pagination" id="aboutPagination"></div>
-
     </div>
 
     <script src="./js/jquery-3.7.1.js"></script>
@@ -279,9 +284,12 @@
     <script>
       // Extend val() to refresh only the dialogue text on language change (no re-slide)
       var _origVal = val;
-      val = function(selectedLang) {
+      val = function (selectedLang) {
         _origVal(selectedLang);
-        if (typeof updateDialogue === "function" && typeof swiper !== "undefined") {
+        if (
+          typeof updateDialogue === "function" &&
+          typeof swiper !== "undefined"
+        ) {
           updateDialogue(slideData[swiper.activeIndex]);
         }
       };
@@ -297,25 +305,45 @@
       var slideData = [
         {
           video: "1.mp4",
-          left: { en: "he took my pencil", hi: "उसने मेरी पेंसिल ले ली", gu: "તેણે મારી પેન્સિલ લઈ લીધી" },
-          right: { en: "Don't complain about small things", hi: "छोटी - छोटी बातों पर शिकायत न करें", gu: "નાની નાની વાતમાં ફરિયાદ ન કરવી" },
+          left: {
+            en: "he took my pencil",
+            hi: "उसने मेरी पेंसिल ले ली",
+            gu: "તેણે મારી પેન્સિલ લઈ લીધી",
+          },
+          right: {
+            en: "Don't complain about small things",
+            hi: "छोटी - छोटी बातों पर शिकायत न करें",
+            gu: "નાની નાની વાતમાં ફરિયાદ ન કરવી",
+          },
           showRight: true,
-          leftPos: { left: "49vw", top: "16.3vw" },
+          leftPos: { left: "49vw", top: "12vw" },
           rightPos: { left: "80vw", top: "11.67vw" },
         },
 
         {
           video: "2.mp4",
-          left: { en: "he hit me", hi: "उसने मुझे मारा", gu: "તેણે મને માર્યું" },
-          right: { en: "but he apologised later", hi: "पर उसने बाद में माफी माँगी", gu: "પણ તેણે પછી માફી માંગી" },
+          left: {
+            en: "he hit me",
+            hi: "उसने मुझे मारा",
+            gu: "તેણે મને માર્યું",
+          },
+          right: {
+            en: "but he apologised later",
+            hi: "पर उसने बाद में माफी माँगी",
+            gu: "પણ તેણે પછી માફી માંગી",
+          },
           showRight: true,
-          leftPos: { left: "43.7vw", top: "16.3vw" },
+          leftPos: { left: "48vw", top: "15vw" },
           rightPos: { left: "76vw", top: "10vw" },
         },
 
         {
           video: "3.mp4",
-          left: { en: "mummy didn't cook my fav food", hi: "माँ ने मेरा मनपसंद भोजन नहीं बनाया", gu: "મમ્મીએ મારું મનપસંદ ભોજન ન બનાવ્યું" },
+          left: {
+            en: "mummy didn't cook my fav food",
+            hi: "माँ ने मेरा मनपसंद भोजन नहीं बनाया",
+            gu: "મમ્મીએ મારું મનપસંદ ભોજન ન બનાવ્યું",
+          },
           right: { en: "", hi: "", gu: "" },
           showRight: false,
           leftPos: { left: "43.7vw", top: "16.3vw" },
@@ -325,17 +353,25 @@
 
         {
           video: "4.mp4",
-          left: { en: "papa didn't take me out", hi: "पापा मुझे घुमाने नहीं ले गए", gu: "પપ્પા મને ફરવા ન લઈ ગયા" },
+          left: {
+            en: "papa didn't take me out",
+            hi: "पापा मुझे घुमाने नहीं ले गए",
+            gu: "પપ્પા મને ફરવા ન લઈ ગયા",
+          },
           right: { en: "", hi: "", gu: "" },
           showRight: false,
-          mirrorBubble: true,
-          leftPos: { left: "77.7vw", top: "8vw" },
+          mirrorBubble: false,
+          leftPos: { left: "45vw", top: "9vw" },
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
 
         {
           video: "5.mp4",
-          left: { en: "my friends don't play with me", hi: "मेरा दोस्त मेरे साथ खेलता नहीं", gu: "મારા મિત્રો મારી સાથે નથી રમતા" },
+          left: {
+            en: "my friends don't play with me",
+            hi: "मेरा दोस्त मेरे साथ खेलता नहीं",
+            gu: "મારા મિત્રો મારી સાથે નથી રમતા",
+          },
           right: { en: "", hi: "", gu: "" },
           showRight: false,
           leftPos: { left: "41vw", top: "16.3vw" },
@@ -345,45 +381,65 @@
 
         {
           video: "6.mp4",
-          left: { en: "he got more, I didn't get any", hi: "उसे ज्यादा मिला, मुझे कुछ नहीं मिला", gu: "એને વધારે મળ્યું, મને કાંઈ ન મળ્યું" },
+          left: {
+            en: "he got more, I didn't get any",
+            hi: "उसे ज्यादा मिला, मुझे कुछ नहीं मिला",
+            gu: "એને વધારે મળ્યું, મને કાંઈ ન મળ્યું",
+          },
           right: { en: "", hi: "", gu: "" },
           showRight: false,
           mirrorBubble: true,
-          leftPos: { left: "80vw", top: "16vw" },
+          leftPos: { left: "82vw", top: "12vw" },
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
 
         {
           video: "7.mp4",
-          left: { en: "my friend has a video game", hi: "मेरे दोस्त के पास वीडियो गेम है, मेरे पास नहीं", gu: "મારા મિત્ર પાસે વિડિઓ ગેમ છે, મારી પાસે નથી" },
+          left: {
+            en: "my friend has a video game",
+            hi: "मेरे दोस्त के पास वीडियो गेम है, मेरे पास नहीं",
+            gu: "મારા મિત્ર પાસે વિડિઓ ગેમ છે, મારી પાસે નથી",
+          },
           right: { en: "", hi: "", gu: "" },
           showRight: false,
-          leftPos: { left: "60vw", top: "9vw" },
+          leftPos: { left: "62vw", top: "9vw" },
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
 
         {
           video: "8.mp4",
-          left: { en: "I don't like this food", hi: "मुझे यह खाना पसंद नहीं", gu: "મને આ ખાવાનું નથી ગમતું." },
+          left: {
+            en: "I don't like this food",
+            hi: "मुझे यह खाना पसंद नहीं",
+            gu: "મને આ ખાવાનું નથી ગમતું.",
+          },
           right: { en: "", hi: "", gu: "" },
           showRight: false,
           mirrorBubble: true,
-          leftPos: { left: "80vw", top: "16.3vw" },
+          leftPos: { left: "80vw", top: "12vw" },
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
 
         {
           video: "9.mp4",
-          left: { en: "my sibling has new clothes", hi: "मेरे भाई / बहन के पास नए कपड़े है", gu: "મારા ભાઈ/બેન પાસે નવા કપડાં છે" },
+          left: {
+            en: "my sibling has new clothes",
+            hi: "मेरे भाई / बहन के पास नए कपड़े है",
+            gu: "મારા ભાઈ/બેન પાસે નવા કપડાં છે",
+          },
           right: { en: "", hi: "", gu: "" },
           showRight: false,
-          leftPos: { left: "64vw", top: "9vw" },
+          leftPos: { left: "69vw", top: "9vw" },
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
 
         {
           video: "10.mp4",
-          left: { en: "papa didn't buy the new game", hi: "पापा ने मेरे लिए नया गेम नहीं खरीदा", gu: "પપ્પાએ મારી માટે નવી ગેમ ન ખરીદી." },
+          left: {
+            en: "papa didn't buy the new game",
+            hi: "पापा ने मेरे लिए नया गेम नहीं खरीदा",
+            gu: "પપ્પાએ મારી માટે નવી ગેમ ન ખરીદી.",
+          },
           right: { en: "", hi: "", gu: "" },
           showRight: false,
           mirrorBubble: true,
@@ -473,7 +529,7 @@
       }
 
       function updateDialogue(data) {
-        var langMap = { "English": "en", "Hindi": "hi", "Gujrati": "gu" };
+        var langMap = { English: "en", Hindi: "hi", Gujrati: "gu" };
         var langKey = langMap[sessionStorage.getItem("lang")] || "en";
         var leftEl = document.getElementById("dialogueLeft");
         var rightEl = document.getElementById("dialogueRight");
@@ -482,15 +538,24 @@
           leftEl.style.display = "none";
         } else {
           leftEl.style.display = "flex";
-          document.getElementById("dialogueLeftText").textContent = typeof data.left === "object" ? (data.left[langKey] || data.left.en) : data.left;
+          document.getElementById("dialogueLeftText").textContent =
+            typeof data.left === "object"
+              ? data.left[langKey] || data.left.en
+              : data.left;
           leftEl.style.left = data.leftPos.left;
           leftEl.style.top = data.leftPos.top;
-          leftEl.classList.toggle("bubble-mirrored", data.mirrorBubble === true);
+          leftEl.classList.toggle(
+            "bubble-mirrored",
+            data.mirrorBubble === true,
+          );
         }
 
         rightEl.style.display = data.showRight ? "flex" : "none";
         if (data.showRight) {
-          document.getElementById("dialogueRightText").textContent = typeof data.right === "object" ? (data.right[langKey] || data.right.en) : data.right;
+          document.getElementById("dialogueRightText").textContent =
+            typeof data.right === "object"
+              ? data.right[langKey] || data.right.en
+              : data.right;
           rightEl.style.left = data.rightPos.left;
           rightEl.style.top = data.rightPos.top;
         }

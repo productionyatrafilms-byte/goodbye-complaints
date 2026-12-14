@@ -1,4 +1,4 @@
-﻿﻿<!doctype html>
+﻿<!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
@@ -10,50 +10,56 @@
     <link rel="stylesheet" href="./css/what.css" />
   </head>
   <body id="body">
-
-
     <div class="about-canvas">
-    <!-- Language Selector -->
-    <div id="langSelect">
-      <div id="language">
-        <label
-          ><input
-            type="radio"
-            onclick="val('English')"
-            name="lang"
-            id="en"
-            value="English"
-          /><span>E</span></label
-        >
-        <label
-          ><input
-            type="radio"
-            onclick="val('Hindi')"
-            name="lang"
-            id="hi"
-            value="Hindi"
-          /><span>H</span></label
-        >
-        <label
-          ><input
-            type="radio"
-            onclick="val('Gujrati')"
-            name="lang"
-            id="gu"
-            value="Gujrati"
-          /><span>G</span></label
-        >
+      <!-- Language Selector -->
+      <div id="langSelect">
+        <div id="language">
+          <label
+            ><input
+              type="radio"
+              onclick="val('English')"
+              name="lang"
+              id="en"
+              value="English"
+            /><span>E</span></label
+          >
+          <label
+            ><input
+              type="radio"
+              onclick="val('Hindi')"
+              name="lang"
+              id="hi"
+              value="Hindi"
+            /><span>H</span></label
+          >
+          <label
+            ><input
+              type="radio"
+              onclick="val('Gujrati')"
+              name="lang"
+              id="gu"
+              value="Gujrati"
+            /><span>G</span></label
+          >
+        </div>
       </div>
-    </div>
 
-    <!-- Home Button -->
-    <a href="./index.html" class="home-btn about-home-btn">
-      <img src="./assets/images/backbtn.png" alt="back" />
-    </a>
+      <!-- Home Button -->
+      <a href="./index.html" class="home-btn about-home-btn">
+        <img src="./assets/images/backbtn.png" alt="back" />
+      </a>
 
       <div class="about-bg"></div>
-      <img src="./assets/images/upperclouds.png" alt="" class="about-clouds-top" />
-      <img src="./assets/images/bottomclouds.png" alt="" class="about-clouds-bottom" />
+      <img
+        src="./assets/images/upperclouds.png"
+        alt=""
+        class="about-clouds-top"
+      />
+      <img
+        src="./assets/images/bottomclouds.png"
+        alt=""
+        class="about-clouds-bottom"
+      />
 
       <!-- Title bar -->
       <div class="about-title-bar">
@@ -255,7 +261,6 @@
 
       <!-- Pagination dots -->
       <div class="about-pagination" id="whyPagination"></div>
-
     </div>
 
     <script src="./js/jquery-3.7.1.js"></script>
@@ -280,7 +285,7 @@
           },
           showRight: false,
           right: { en: "", hi: "", gu: "" },
-          leftPos: { left: "58vw", top: "12vw" },
+          leftPos: { left: "60vw", top: "10vw" },
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
         {
@@ -302,7 +307,7 @@
           },
           showRight: false,
           right: { en: "", hi: "", gu: "" },
-          leftPos: { right: "10vw", top: "10vw" },
+          leftPos: { left: "77.7vw", top: "10vw" },
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
         {
@@ -317,8 +322,8 @@
             hi: "मैं अपनी गुड़िया के साथ खेलना चाहती हूँ",
             gu: "હું મારી ઢીંગલી સાથે રમવા ઇચ્છુ છું",
           },
-          leftPos: { left: "60vw", top: "10vw" },
-          rightPos: { left: "62vw", top: "20vw" },
+          leftPos: { left: "63vw", top: "10vw" },
+          rightPos: { left: "65vw", top: "20vw" },
         },
         {
           left: {
@@ -328,7 +333,7 @@
           },
           showRight: false,
           right: { en: "", hi: "", gu: "" },
-          leftPos: { left: "66vw", top: "8vw" },
+          leftPos: { left: "62vw", top: "22vw" },
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
         {
@@ -339,7 +344,7 @@
           },
           showRight: false,
           right: { en: "", hi: "", gu: "" },
-          leftPos: { left: "65vw", top: "16.3vw" },
+          leftPos: { left: "63vw", top: "24vw" },
           rightPos: { left: "74.48vw", top: "11.67vw" },
         },
       ];
@@ -424,6 +429,7 @@
             : data.left;
         leftEl.style.left = data.leftPos.left;
         leftEl.style.top = data.leftPos.top;
+        leftEl.classList.toggle("bubble-mirrored", data.mirrorBubble === true);
 
         rightEl.style.display = data.showRight ? "flex" : "none";
         if (data.showRight) {
