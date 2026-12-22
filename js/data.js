@@ -26,8 +26,8 @@ var SITE_DATA = {
   site: {
     title: {
       en: "Say Goodbye to Complaints",
-      hi: "शिकायतों से छुटकारा",
-      gu: "ફરિયાદોથી છુટકારો",
+      hi: "कहो शिकायतों को अलविदा",
+      gu: "કહો ફરિયાદોને અલવિદા",
     },
   },
   index: {
@@ -48,7 +48,7 @@ var SITE_DATA = {
     },
     complaints: {
       en: "Complaints",
-      hi: "शिकायतें",
+      hi: "शिकायतों",
       gu: "ફરિયાદો",
     },
     enter: {
@@ -60,12 +60,12 @@ var SITE_DATA = {
       {
         href: "./what.html",
         label: {
-          en: "What is complain?",
+          en: "What is a complaint?",
           hi: "शिकायत क्या है?",
           gu: "ફરિયાદ શું છે?",
         },
         transition: {
-          en: "What is complain?",
+          en: "What is a complaint?",
           hi: "शिकायत\nक्या है?",
           gu: "ફરિયાદ\nશું છે?",
         },
@@ -74,13 +74,13 @@ var SITE_DATA = {
         href: "./about.html?slide=1",
         label: {
           en: "What do we complain about ?",
-          hi: "हम कैसी शिकायतें करते हैं ?",
-          gu: "આપણે કેવા પ્રકારની ફરિયાદો કરીએ છીએ ?",
+          hi: "हम कैसी शिकायतें करते हैं ? ",
+          gu: "આપણે કેવી ફરિયાદો કરીએ છીએ?",
         },
         transition: {
           en: "What do we complain about ?",
-          hi: "हम कैसी शिकायतें करते हैं ?",
-          gu: "આપણે કેવા પ્રકારની ફરિયાદો કરીએ છીએ ?",
+          hi: "हम कैसी शिकायतें करते हैं ? ",
+          gu: "આપણે કેવી ફરિયાદો કરીએ છીએ?",
         },
       },
       {
@@ -113,13 +113,13 @@ var SITE_DATA = {
         href: "./instead.html",
         label: {
           en: "What should we do instead of complaining?",
-          hi: "शिकायत करने के बजाय हमें क्या करना चाहिए ?",
-          gu: "ફરિયાદ કરવાને બદલે આપણે શું કરવું જોઈએ?",
+          hi: "शिकायत के बजाय क्या करें?",
+          gu: "ફરિયાદને બદલે શું કરવું?",
         },
         transition: {
           en: "What should we do instead of complaining?",
-          hi: "शिकायत करने के बजाय हमें क्या करना चाहिए ?",
-          gu: "ફરિયાદ કરવાને બદલે આપણે શું કરવું જોઈએ?",
+          hi: "शिकायत के बजाय क्या करें?",
+          gu: "ફરિયાદને બદલે શું કરવું?",
         },
       },
     ],
@@ -127,12 +127,12 @@ var SITE_DATA = {
   what: {
     page: "what.html",
     topic: {
-      en: "What is complain?",
+      en: "What is a complaint?",
       hi: "शिकायत क्या है?",
       gu: "ફરિયાદ શું છે?",
     },
     cloudLabel: {
-      en: "What is complain?",
+      en: "What is a complaint?",
       hi: "शिकायत\nक्या है?",
       gu: "ફરિયાદ\nશું છે?",
     },
@@ -151,13 +151,13 @@ var SITE_DATA = {
     page: "about.html",
     topic: {
       en: "What do we complain about ?",
-      hi: "हम कैसी शिकायतें करते हैं ?",
-      gu: "આપણે કેવા પ્રકારની ફરિયાદો કરીએ છીએ ?",
+      hi: "हम कैसी शिकायतें करते हैं ? ",
+      gu: "આપણે કેવી ફરિયાદો કરીએ છીએ?",
     },
     cloudLabel: {
       en: "What do we complain about ?",
-      hi: "हम कैसी शिकायतें करते हैं ?",
-      gu: "આપણે કેવા પ્રકારની ફરિયાદો કરીએ છીએ ?",
+      hi: "हम कैसी शिकायतें करते हैं ? ",
+      gu: "આપણે કેવી ફરિયાદો કરીએ છીએ?",
     },
     slides: [
       {
@@ -212,7 +212,7 @@ var SITE_DATA = {
         video: "p2/7.mp4",
         text: {
           en: "My friend has a video game and I don't",
-          hi: "मेरे दोस्त के पास वीडियो गेम है, मेरे पास नहीं",
+          hi: "मेरे दोस्त के पास वीडियो गेम है, मेरे पास नहीं ",
           gu: "મારા મિત્ર પાસે વિડિયો ગેમ છે, મારી પાસે નથી",
         },
       },
@@ -220,7 +220,7 @@ var SITE_DATA = {
         video: "p2/8.mp4",
         text: {
           en: "I don't like this food",
-          hi: "मुझे यह खाना पसंद नहीं है।",
+          hi: "मुझे यह खाना पसंद नहीं है",
           gu: "મને આ ખાવાનું નથી ગમતું",
         },
       },
@@ -236,8 +236,8 @@ var SITE_DATA = {
         video: "p2/10.mp4",
         text: {
           en: "Papa didn't buy me the new game.",
-          hi: "पापा ने मुझे नई गेम नहीं दिलाई ।",
-          gu: "પપ્પાએ એ મને નવી ગમે નહીં અપાવી.",
+          hi: "पापा ने मुझे नई गेम नहीं दिलाई",
+          gu: "પપ્પાએ એ મને નવી ગમે નહીં અપાવી",
         },
       },
     ],
@@ -275,7 +275,7 @@ var SITE_DATA = {
         video: "p3/3.mp4",
         text: {
           en: "When we are dissatisfied with what we have",
-          hi: "जब हमारे पास जो है उससे हम असंतुष्ट हैं",
+          hi: "जब हमारे पास जो है उससे हम असंतुष्ट होते हैं",
           gu: "જ્યારે આપણી પાસે જે છે તેનાથી આપણે અસંતુષ્ટ હોઈએ છીએ",
         },
       },
@@ -339,7 +339,7 @@ var SITE_DATA = {
         text: {
           en: "Our friends do not mingle with us",
           hi: "हमारे दोस्त हमसे घुलते-मिलते नहीं हैं",
-          gu: "આપણા  મિત્રો આપણી સાથે ભળતા નથી",
+          gu: "આપણા મિત્રો આપણી સાથે ભળતા નથી",
         },
       },
       {
@@ -356,13 +356,13 @@ var SITE_DATA = {
     page: "instead.html",
     topic: {
       en: "What should we do instead of complaining?",
-      hi: "शिकायत करने के बजाय हमें क्या करना चाहिए ?",
-      gu: "ફરિયાદ કરવાને બદલે આપણે શું કરવું જોઈએ?",
+      hi: "शिकायत के बजाय क्या करें?",
+      gu: "ફરિયાદને બદલે શું કરવું?",
     },
     cloudLabel: {
       en: "What should we do instead of complaining?",
-      hi: "शिकायत करने के बजाय हमें क्या करना चाहिए ?",
-      gu: "ફરિયાદ કરવાને બદલે આપણે શું કરવું જોઈએ?",
+      hi: "शिकायत के बजाय क्या करें?",
+      gu: "ફરિયાદને બદલે શું કરવું?",
     },
     slides: [
       {
@@ -393,8 +393,8 @@ var SITE_DATA = {
         video: "p5/4.mp4",
         text: {
           en: "We should find satisfaction by considering those who lack what we possess.",
-          hi: "जिन लोगों के पास हमारे जितना भी नहीं है, उनका विचार करके हमें संतोषी बनना चाहिए",
-          gu: "જેમની પાસે આપણા જેટલું પણ નથી, તેનો વિચાર કરીને આપણે સંતોષી બનવું જોઈએ.",
+          hi: "जिन लोगों के पास हमारे जितना भी नहीं है, उनके बारे में सोचकर हमें संतोषी बनना चाहिए।",
+          gu: "જેમની પાસે આપણી પાસે છે એટલું પણ નથી, તેમના વિશે વિચારીને આપણે સંતોષી બનવું જોઈએ.",
         },
       },
       {
