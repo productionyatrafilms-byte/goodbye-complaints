@@ -489,9 +489,9 @@ var SITE_DATA = {
       gu: "મમ્મી મને બાગમાં ફરવા ન લઈ ગઈ",
     },
     {
-      en: "I don't have any good games",
-      hi: "मेरे पास कोई अच्छा गेम नहीं है",
-      gu: "મારી પાસે કોઈ સારી ગેમ નથી",
+      en: "I don't have any good outfits.",
+      hi: "मेरे पास अच्छे कपड़े नहीं हैं",
+      gu: "મારી પાસે સારાં કપડાં નથી",
     },
     {
       en: "I want to buy new shoes",
